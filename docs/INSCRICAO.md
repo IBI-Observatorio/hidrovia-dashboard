@@ -15,6 +15,10 @@ WORKOS_CLIENT_ID, WORKOS_API_KEY, WORKOS_COOKIE_PASSWORD (32+), NEXT_PUBLIC_WORK
 CONTAS_API_URL (https://mcp.ibi-observatorio.org), CONTAS_SEGREDO_INTERNO (igual ao da API),
 PAINEL_USO_ADMINS, URL_MCP_PUBLICA, TERMO_VERSAO, CONTATO_PRIVACIDADE.
 
+URL_PUBLICA_SITE é OBRIGATÓRIA em produção: as rotas POST (/api/inscricao, /api/inscricao/chave,
+/api/painel-uso/bloqueio) só aceitam Origin igual à origem dela e Content-Type application/json
+(defesa contra CSRF). Sem ela, só http://localhost:* passa, ou seja, em produção tudo dá 403.
+
 ## Dependência
 O site NÃO guarda inscrição: tudo mora no Postgres da MCP (schema contas), via /interno/*.
 Se a API estiver fora, /inscricao e /painel-uso falham fechadas (erro), nunca liberam acesso.

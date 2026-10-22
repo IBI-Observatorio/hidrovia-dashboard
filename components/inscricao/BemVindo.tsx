@@ -20,7 +20,8 @@ export default function BemVindo(props: {
     setGerando(true);
     setErro("");
     try {
-      const j = await (await fetch("/api/inscricao/chave", { method: "POST" })).json();
+      const j = await (await fetch("/api/inscricao/chave", { method: "POST",
+        headers: { "Content-Type": "application/json" }, body: "{}" })).json();
       if (j.ok) setChave(j.chave); else setErro(j.erro ?? "Não foi possível gerar.");
     } catch { setErro("Falha de conexão."); } finally { setGerando(false); }
   }

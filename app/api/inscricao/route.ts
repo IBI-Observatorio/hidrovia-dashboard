@@ -6,12 +6,17 @@ import { NextResponse } from "next/server";
 import { ErroContas, inscrever } from "@/lib/contas/api";
 import { respostaDeErro } from "@/lib/contas/respostas";
 import { termoVersao } from "@/lib/contas/config";
+import { origemPermitida } from "@/lib/contas/origem";
 import { validarInscricao } from "@/lib/contas/validacao";
 
 export const dynamic = "force-dynamic";
 const SEM_CACHE = { "Cache-Control": "private, no-store" };
 
 export async function POST(request: Request) {
+  if (!origemPermitida(request.headers.get("origin"), request.headers.get("content-type"), true,
+                       process.env.URL_PUBLICA_SITE))
+    return NextResponse.json({ ok: false, erro: "Origem não permitida." },
+                             { status: 403, headers: SEM_CACHE });
   const { user } = await withAuth();
   if (!user) return NextResponse.json({ ok: false, erro: "Sessão expirada. Entre de novo." },
                                       { status: 401, headers: SEM_CACHE });
