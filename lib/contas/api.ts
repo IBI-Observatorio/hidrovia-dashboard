@@ -1,3 +1,4 @@
+import "server-only";
 // Cliente SERVER-SIDE das rotas /interno da API da MCP (spec §3.2 e §5.1).
 // Só route handlers e server components importam isto: o segredo nunca vai ao navegador.
 //   CONTAS_API_URL          ex.: https://mcp.ibi-observatorio.org
@@ -38,18 +39,36 @@ export type Relatorio = {
                                          | "inscrito_em">[];
 };
 
+const TEMPO_LIMITE_MS = 10_000;
+
 async function chamar<T>(caminho: string, init: { method?: string; body?: unknown } = {}): Promise<T> {
   const base = process.env.CONTAS_API_URL;
   const segredo = process.env.CONTAS_SEGREDO_INTERNO;
   if (!base || !segredo) throw new ErroContas(503, "CONTAS_API_URL/CONTAS_SEGREDO_INTERNO ausentes.");
-  const resp = await fetch(`${base.replace(/\/$/, "")}${caminho}`, {
-    method: init.method ?? "GET",
-    headers: { "X-Interno-Segredo": segredo, "Content-Type": "application/json" },
-    body: init.body === undefined ? undefined : JSON.stringify(init.body),
-    cache: "no-store",
-  });
-  if (!resp.ok) throw new ErroContas(resp.status, (await resp.text()).slice(0, 500));
-  return (await resp.json()) as T;
+  let resp: Response;
+  try {
+    resp = await fetch(`${base.replace(/\/$/, "")}${caminho}`, {
+      method: init.method ?? "GET",
+      headers: { "X-Interno-Segredo": segredo, "Content-Type": "application/json" },
+      body: init.body === undefined ? undefined : JSON.stringify(init.body),
+      cache: "no-store",
+      signal: AbortSignal.timeout(TEMPO_LIMITE_MS),
+    });
+  } catch {
+    // Rede fora, DNS, recusa de conexão ou estouro do prazo: nunca vaza como TypeError.
+    throw new ErroContas(503, "API de contas inalcançável ou lenta demais.");
+  }
+  if (!resp.ok) {
+    const texto = await resp.text().catch(() => "");
+    throw new ErroContas(resp.status, texto.slice(0, 500));
+  }
+  try {
+    return (await resp.json()) as T;
+  } catch (e) {
+    // SyntaxError = a API respondeu algo que não é JSON; o resto é o prazo estourando no corpo.
+    if (e instanceof SyntaxError) throw new ErroContas(502, "Resposta inválida da API de contas.");
+    throw new ErroContas(503, "API de contas inalcançável ou lenta demais.");
+  }
 }
 
 export const situacao = (id: string) =>

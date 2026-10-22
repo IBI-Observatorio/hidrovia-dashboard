@@ -1,3 +1,4 @@
+import "server-only";
 // Mapeia falhas da API de contas para a resposta ao navegador, sem vazar detalhe.
 import { ErroContas } from "./api";
 
