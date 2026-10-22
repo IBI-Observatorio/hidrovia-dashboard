@@ -1,7 +1,7 @@
 // /inscricao — acesso gratuito aos dados do Observatório via IA (MCP) e API REST.
 // Sem sessão: apresentação + "Entrar com Google". Com sessão: formulário ou boas-vindas.
 import type { Metadata } from "next";
-import { getSignInUrl, withAuth } from "@workos-inc/authkit-nextjs";
+import { withAuth } from "@workos-inc/authkit-nextjs";
 import BackLink from "@/components/BackLink";
 import BemVindo from "@/components/inscricao/BemVindo";
 import FormularioInscricao from "@/components/inscricao/FormularioInscricao";
@@ -21,7 +21,9 @@ export default async function Page() {
     corpo = (
       <div className="bg-azul-medio rounded-lg p-5 border border-white/10 flex flex-col gap-4">
         <p className="text-gray-300">Entre com sua conta Google para se inscrever. A inscrição é gratuita e o acesso é liberado na hora.</p>
-        <a href={await getSignInUrl()} className="self-start rounded-full bg-gradient-to-r from-ibi-green to-ibi-blue px-6 py-3.5 text-sm font-semibold text-white hover:-translate-y-0.5">Entrar com Google</a>
+        {/* /entrar (route handler) chama getSignInUrl(): ele grava o cookie PKCE, o que o
+            AuthKit 4.5 não permite durante a renderização de um Server Component. */}
+        <a href="/entrar" className="self-start rounded-full bg-gradient-to-r from-ibi-green to-ibi-blue px-6 py-3.5 text-sm font-semibold text-white hover:-translate-y-0.5">Entrar com Google</a>
       </div>
     );
   } else if (user.emailVerified !== true) {
