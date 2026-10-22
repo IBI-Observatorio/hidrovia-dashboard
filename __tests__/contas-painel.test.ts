@@ -26,6 +26,13 @@ describe("periodoDaBusca", () => {
     expect(periodoDaBusca({ desde: "2026-09-01", ate: "2026-09-10" }, hoje))
       .toEqual({ desde: "2026-09-01", ate: "2026-09-10" });
   });
+  it("período de até 366 dias passa; mais que isso (a API recusa) cai no padrão", () => {
+    expect(periodoDaBusca({ desde: "2025-09-28", ate: "2026-09-29" }, hoje))
+      .toEqual({ desde: "2025-09-28", ate: "2026-09-29" }); // 366 dias de diferença
+    expect(periodoDaBusca({ desde: "2025-09-27", ate: "2026-09-29" }, hoje))
+      .toEqual({ desde: "2026-08-30", ate: "2026-09-28" }); // 367
+    expect(periodoDaBusca({ desde: "2000-01-01", ate: "2026-09-28" }, hoje).desde).toBe("2026-08-30");
+  });
   it("data inválida ou invertida cai no padrão", () => {
     expect(periodoDaBusca({ desde: "2026-13-01", ate: "x" }, hoje).ate).toBe("2026-09-28");
     expect(periodoDaBusca({ desde: "2026-09-10", ate: "2026-09-01" }, hoje).desde).toBe("2026-08-30");
