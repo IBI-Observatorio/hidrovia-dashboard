@@ -62,6 +62,12 @@ const nextConfig: NextConfig = {
           { key: "Cache-Control", value: "no-store, max-age=0" },
         ],
       },
+      // Páginas com sessão (inscrição e painel de uso) e o fluxo de login: nunca no cache
+      // de borda do Railway — a resposta depende de QUEM está logado.
+      {
+        source: "/(inscricao|painel-uso|callback|entrar|sair)(.*)",
+        headers: [{ key: "Cache-Control", value: "private, no-store" }],
+      },
     ];
   },
 };

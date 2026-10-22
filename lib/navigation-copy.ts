@@ -24,6 +24,7 @@ export const navigationCopy = {
       { label: "Análises", href: "/analises" },
       { label: "Sobrecusto Rodoviário", href: "/sobrecusto-rodoviario" },
       { label: "Receber dados", href: "/#receber" },
+      { label: "Dados via IA", href: "/inscricao" },
     ],
   },
 
@@ -87,6 +88,7 @@ export const navigationCopy = {
           { label: "Portos",                href: "/portos" },
           { label: "Hidrovia Amazônica",    href: "/hidrovia" },
           { label: "Análises",              href: "/analises" },
+          { label: "Dados via IA",          href: "/inscricao" },
         ],
       },
       {

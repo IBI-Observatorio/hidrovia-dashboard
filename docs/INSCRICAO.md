@@ -1,0 +1,20 @@
+# Inscrição e painel de uso (Dados via IA)
+
+Spec: docs/superpowers/specs/2026-09-28-login-e-inscricao-design.md. Plano da API/MCP e runbook de
+produção: repositório MCP_DadosPublicosANTAQ, docs/contas-implantacao.md.
+
+## Rotas
+- /inscricao — apresentação, login Google (WorkOS), formulário, boas-vindas com link da MCP e chave.
+- /inscricao/termo — termo de uso e privacidade (versão em TERMO_VERSAO).
+- /painel-uso — só PAINEL_USO_ADMINS; relatório e bloqueio.
+- /entrar, /callback, /sair — fluxo de login.
+
+## Variáveis (Railway → hidrovia-dashboard → Variables)
+WORKOS_CLIENT_ID, WORKOS_API_KEY, WORKOS_COOKIE_PASSWORD (32+), NEXT_PUBLIC_WORKOS_REDIRECT_URI
+(https://dados.ibi-observatorio.org/callback), URL_PUBLICA_SITE (https://dados.ibi-observatorio.org),
+CONTAS_API_URL (https://mcp.ibi-observatorio.org), CONTAS_SEGREDO_INTERNO (igual ao da API),
+PAINEL_USO_ADMINS, URL_MCP_PUBLICA, TERMO_VERSAO, CONTATO_PRIVACIDADE.
+
+## Dependência
+O site NÃO guarda inscrição: tudo mora no Postgres da MCP (schema contas), via /interno/*.
+Se a API estiver fora, /inscricao e /painel-uso falham fechadas (erro), nunca liberam acesso.
