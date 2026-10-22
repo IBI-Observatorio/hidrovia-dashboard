@@ -508,6 +508,10 @@ export async function POST(request: Request) {
   const { user } = await withAuth();
   if (!user) return NextResponse.json({ ok: false, erro: "Sessão expirada. Entre de novo." },
                                       { status: 401, headers: SEM_CACHE });
+  // O e-mail vai para o cadastro e o relatório: só o verificado pela WorkOS (auditoria A-05).
+  if (user.emailVerified !== true)
+    return NextResponse.json({ ok: false, erro: "Entre com uma conta Google de e-mail verificado." },
+                             { status: 403, headers: SEM_CACHE });
   const corpo = await request.json().catch(() => null);
   const v = validarInscricao(corpo);
   if (!v.ok) return NextResponse.json({ ok: false, erros: v.erros }, { status: 400, headers: SEM_CACHE });
@@ -947,7 +951,7 @@ git commit -m "feat(inscricao): termo de uso e aviso de privacidade (rascunho pa
 **Interfaces:**
 - Consumes: `withAuth`, `relatorio`, `definirBloqueio`, `Relatorio`.
 - Produces:
-  - `ehAdmin(email: string | null | undefined, lista: string | undefined): boolean`
+  - `ehAdmin(user: { email?: string | null; emailVerified?: boolean } | null | undefined, lista: string | undefined): boolean`
   - `periodoDaBusca(busca: { desde?: string; ate?: string }, hoje: Date): { desde: string; ate: string }` (padrão: últimos 30 dias; datas inválidas caem no padrão)
   - `POST /api/painel-uso/bloqueio` com corpo `{inscrito_id, bloquear, motivo}`
 
@@ -960,12 +964,17 @@ import { ehAdmin } from "@/lib/contas/admins";
 import { periodoDaBusca } from "@/lib/contas/periodo";
 
 describe("ehAdmin", () => {
+  const ok = (email: string) => ({ email, emailVerified: true });
   it("compara sem caixa e sem espaços", () => {
-    expect(ehAdmin("Bruno@Exemplo.org", " bruno@exemplo.org , outro@x.org")).toBe(true);
+    expect(ehAdmin(ok("Bruno@Exemplo.org"), " bruno@exemplo.org , outro@x.org")).toBe(true);
   });
   it("lista vazia ou e-mail ausente nega", () => {
-    expect(ehAdmin("a@b.org", "")).toBe(false);
+    expect(ehAdmin(ok("a@b.org"), "")).toBe(false);
     expect(ehAdmin(undefined, "a@b.org")).toBe(false);
+  });
+  it("e-mail NÃO verificado nega, mesmo na lista (auditoria A-05)", () => {
+    expect(ehAdmin({ email: "a@b.org", emailVerified: false }, "a@b.org")).toBe(false);
+    expect(ehAdmin({ email: "a@b.org" }, "a@b.org")).toBe(false);
   });
 });
 
@@ -995,10 +1004,14 @@ Expected: FAIL.
 `lib/contas/admins.ts`:
 ```ts
 // Quem vê /painel-uso: e-mails em PAINEL_USO_ADMINS (vírgula). Lista vazia = ninguém.
-export function ehAdmin(email: string | null | undefined, lista: string | undefined): boolean {
-  if (!email) return false;
+// Só e-mail VERIFICADO pela WorkOS conta: se algum dia um método de login que aceita e-mail
+// sem verificação for ligado no AuthKit, alguém se cadastraria com o e-mail de um admin e
+// leria o relatório com o dado pessoal de todos (auditoria de segurança do login, A-05).
+type UsuarioSessao = { email?: string | null; emailVerified?: boolean } | null | undefined;
+export function ehAdmin(user: UsuarioSessao, lista: string | undefined): boolean {
+  if (!user?.email || user.emailVerified !== true) return false;
   const admins = (lista ?? "").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean);
-  return admins.includes(email.trim().toLowerCase());
+  return admins.includes(user.email.trim().toLowerCase());
 }
 ```
 
@@ -1039,7 +1052,7 @@ export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
   const { user } = await withAuth();
-  if (!user || !ehAdmin(user.email, process.env.PAINEL_USO_ADMINS))
+  if (!user || !ehAdmin(user, process.env.PAINEL_USO_ADMINS))
     return NextResponse.json({ ok: false }, { status: 404 });
   const corpo = await request.json().catch(() => null);
   const id = Number(corpo?.inscrito_id);
@@ -1104,7 +1117,7 @@ const data = (iso: string | null) => iso ? new Date(iso).toLocaleDateString("pt-
 
 export default async function PainelUso(props: { searchParams: Promise<{ desde?: string; ate?: string }> }) {
   const { user } = await withAuth({ ensureSignedIn: true });
-  if (!ehAdmin(user.email, process.env.PAINEL_USO_ADMINS)) notFound();
+  if (!ehAdmin(user, process.env.PAINEL_USO_ADMINS)) notFound();
   const { desde, ate } = periodoDaBusca(await props.searchParams, new Date());
   const r = await relatorio(desde, ate);
   const t = r.totais;
