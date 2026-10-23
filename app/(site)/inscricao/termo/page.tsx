@@ -1,5 +1,6 @@
-// Termo de uso e aviso de privacidade da inscrição. RASCUNHO até aprovação expressa do Bruno;
-// a versão em vigor vem de TERMO_VERSAO e é gravada em cada inscrição (contas.inscrito.termo_versao).
+// Termo de uso e aviso de privacidade da inscrição. Texto APROVADO pelo Bruno em 23/10/2026 como
+// versão 2026-10-23. Mudar o texto exige nova aprovação e nova TERMO_VERSAO. A versão em vigor vem
+// de TERMO_VERSAO e é gravada em cada inscrição (contas.inscrito.termo_versao).
 import type { Metadata } from "next";
 import BackLink from "@/components/BackLink";
 import { contatoPrivacidade, termoVersao } from "@/lib/contas/config";
