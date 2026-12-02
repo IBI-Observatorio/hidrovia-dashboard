@@ -1,5 +1,5 @@
-// AUTO-GERADO por scripts/gera-itacoatiara-historico-diario.mjs em 2026-11-10T17:57:14.181Z
-// GIT: 494e571 (dirty)
+// AUTO-GERADO por scripts/gera-itacoatiara-historico-diario.mjs em 2026-12-02T08:04:22.275Z
+// GIT: 164a213 (dirty)
 //
 // Série diária Itacoatiara (16030000) 2016-2026.
 // Fonte: HidroWeb/ANA — data/itacoatiara_hidroweb.csv
@@ -3993,16 +3993,38 @@ export const ITACOATIARA_HISTORICO_DIARIO: Record<number, Record<string, number>
     "2026-11-07": 3.39,
     "2026-11-08": 3.39,
     "2026-11-09": 3.38,
-    "2026-11-10": 3.39
+    "2026-11-10": 3.38,
+    "2026-11-11": 3.35,
+    "2026-11-12": 3.34,
+    "2026-11-13": 3.32,
+    "2026-11-14": 3.29,
+    "2026-11-15": 3.25,
+    "2026-11-16": 3.19,
+    "2026-11-17": 3.13,
+    "2026-11-18": 3.07,
+    "2026-11-19": 3.01,
+    "2026-11-20": 2.98,
+    "2026-11-21": 2.95,
+    "2026-11-22": 2.94,
+    "2026-11-23": 2.94,
+    "2026-11-24": 2.94,
+    "2026-11-25": 2.95,
+    "2026-11-26": 2.97,
+    "2026-11-27": 2.99,
+    "2026-11-28": 2.99,
+    "2026-11-29": 3,
+    "2026-11-30": 3,
+    "2026-12-01": 3,
+    "2026-12-02": 3.01
   }
 };
 
 export const ITACOATIARA_HISTORICO_DIARIO_META = {
   anos:        [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
   n_anos:      11,
-  n_obs_total: 3967,
+  n_obs_total: 3989,
   fonte:       "HidroWeb/ANA — estação 16030000",
-  gerado_em:   "2026-11-10T17:57:14.183Z",
-  git_sha:     "494e571f3629bb5ffb6ec10dbc8f1269bdb236c9",
+  gerado_em:   "2026-12-02T08:04:22.277Z",
+  git_sha:     "164a213e06b1d45b9f37a27d26bb1701bd1915cf",
   git_dirty:   true,
 } as const;
