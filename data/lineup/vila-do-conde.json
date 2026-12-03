@@ -3,7 +3,7 @@
  "url": "http://scap.cdp.com.br:8047/",
  "porto": "vila-do-conde",
  "filtro": "graneleiros: soja, milho, farelo, açúcar, trigo, cevada, sorgo · janela: atracados ≤12d, agendados/confirmados −5..+21d",
- "coletadoEm": "2026-12-02",
+ "coletadoEm": "2026-12-03",
  "status": "indisponivel",
  "observacao": "Snapshot deduplica navios repetidos entre berços/terminais (agendamentos múltiplos do mesmo navio).",
  "agendaSemanalMilT": [
@@ -168,5 +168,5 @@
    ]
   }
  ],
- "erro": "fetch failed"
+ "erro": "0 graneleiros na janela — layout do SCAP mudou?"
 }
