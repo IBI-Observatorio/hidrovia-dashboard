@@ -3,7 +3,7 @@
  "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/serie-historica-do-levantamento-de-precos",
  "produto": "OLEO DIESEL S10",
  "metrica": "preço médio de revenda, Brasil, R$/litro",
- "coletadoEm": "2026-11-28",
+ "coletadoEm": "2026-12-05",
  "status": "indisponivel",
  "formato": "[dataFinalSemana ISO, precoRSporLitro]",
  "serie": [
@@ -396,5 +396,5 @@
    7.29
   ]
  ],
- "erro": "fetch failed"
+ "erro": "HTTP 404 na página da série histórica"
 }
