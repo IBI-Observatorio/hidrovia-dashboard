@@ -41,12 +41,38 @@ jobs:
           set -uo pipefail
           PROBLEMS=()
 
+          # Workflow desativado de proposito (gh workflow disable) nao conta como
+          # problema: so registra no log. Ex.: sgb-semanal pausado em 28/10/2026
+          # (SGB tirou do ar o SACE antigo) e atualiza-portos (antaq-api desligada).
+          pausado () {
+            local file="$1" nome="$2" state
+            state=$(gh api "repos/${REPO}/actions/workflows/${file}" -q '.state' 2>/dev/null || echo "")
+            if [ -n "$state" ] && [ "$state" != "active" ]; then
+              echo "::notice::$nome pausado ($state) - ignorado pelo watchdog"
+              return 0
+            fi
+            return 1
+          }
+          # Check do /api/health -> workflow que o alimenta. Se o workflow esta
+          # pausado, o dado parado e esperado e nao vira alarme.
+          workflow_do_check () {
+            case "$1" in
+              sgb)    echo "sgb-semanal.yml" ;;
+              portos) echo "atualiza-portos.yml" ;;
+              *)      echo "" ;;
+            esac
+          }
+
           # ---------- 1. Frescura dos dados via /api/health ----------
           echo "== GET ${BASE_URL}/api/health =="
           if curl -sS --max-time 60 -o health.json -w "%{http_code}" "${BASE_URL}/api/health" | grep -q '^200$'; then
             cat health.json; echo
             if [ "$(jq -r '.ok' health.json)" != "true" ]; then
-              while read -r line; do PROBLEMS+=("dado — $line"); done < <(jq -r '.checks | to_entries[] | select(.value.ok==false) | "\(.key): \(.value.detalhe // "stale")"' health.json)
+              while IFS=$'\t' read -r key detalhe; do
+                wf=$(workflow_do_check "$key")
+                if [ -n "$wf" ] && pausado "$wf" "dado $key"; then continue; fi
+                PROBLEMS+=("dado — $key: $detalhe")
+              done < <(jq -r '.checks | to_entries[] | select(.value.ok==false) | "\(.key)\t\(.value.detalhe // "stale")"' health.json)
             fi
           else
             PROBLEMS+=("/api/health inacessivel ou != 200 (producao fora do ar?)")
@@ -56,6 +82,7 @@ jobs:
           # Cadencia frequente: flag se nunca rodou, ultima != success, ou idade > limite_h
           check_freshness () {
             local file="$1" nome="$2" limite_h="$3" json created concl age_h
+            pausado "$file" "$nome" && return
             json=$(gh api "repos/${REPO}/actions/workflows/${file}/runs?per_page=1" 2>/dev/null || echo '{}')
             created=$(echo "$json" | jq -r '.workflow_runs[0].created_at // empty')
             concl=$(echo "$json" | jq -r '.workflow_runs[0].conclusion // "em_andamento"')
@@ -71,6 +98,7 @@ jobs:
           # mas NAO alarma "nunca rodou" (ex.: cron mensal que ainda nao chegou na 1a data).
           check_sparse () {
             local file="$1" nome="$2" limite_h="$3" json created concl age_h
+            pausado "$file" "$nome" && return
             json=$(gh api "repos/${REPO}/actions/workflows/${file}/runs?per_page=1" 2>/dev/null || echo '{}')
             created=$(echo "$json" | jq -r '.workflow_runs[0].created_at // empty')
             concl=$(echo "$json" | jq -r '.workflow_runs[0].conclusion // "em_andamento"')
