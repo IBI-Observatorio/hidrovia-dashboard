@@ -255,7 +255,9 @@ Script CLI equivalente (uso manual): `python scripts/scrape-enso-cpc.py`.
 ## 🌧️ SACE / SGB — automático (terça)
 
 `sgb-semanal.yml` dispara `/api/cron/refresh-sgb`: o Railway raspa a listagem de
-boletins do Amazonas em `sgb.gov.br`, baixa o PDF mais recente do mês, parseia com
+boletins do Amazonas em `sace.sgb.gov.br/amazonas_boletins.php` (PDFs em
+`sace.sgb.gov.br/boletins/Amazonas/`; o antigo `www.sgb.gov.br/sace` dá 404 desde
+~27/10/2026), baixa o PDF mais recente do mês, parseia com
 `parseBoletimSGB` (`lib/sgb-parser.ts`) e grava `boletins_sgb_cache.json` no volume
 (dedup por número+data, mantém 30). Consumido por `fetchPrevisao2026()` (previsão
 de cheia da home/`/monitor`/briefing); fallback: `PREVISAO_2026` hardcoded.

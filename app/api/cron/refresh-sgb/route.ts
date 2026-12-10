@@ -20,7 +20,8 @@ export const revalidate = 0;
 
 const DATA_DIR = process.env.DATA_DIR ?? join(process.cwd(), "data");
 const CACHE_PATH = join(DATA_DIR, "boletins_sgb_cache.json");
-const BASE = "https://www.sgb.gov.br/sace";
+// SGB migrou o SACE p/ sace.sgb.gov.br (~nov/2026); www.sgb.gov.br/sace dá 404.
+const BASE = "https://sace.sgb.gov.br";
 const LISTA_AMAZONAS = `${BASE}/amazonas_boletins.php`;
 const UA = "Mozilla/5.0 (compatible; IBI-Observatorio/1.0; +https://dados.ibi-observatorio.org)";
 
