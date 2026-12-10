@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-25T20:58:36.432Z",
+  "gerado_em": "2026-12-10T02:19:05.395Z",
   "serie": [
     {
       "data_referencia": "2026-06-08",
@@ -1192,6 +1192,63 @@
       },
       "cmr_atual": 8.88,
       "cota_ita_atual": 3.82,
+      "contexto": {
+        "sgb_numero": null,
+        "enso_status": null,
+        "enso_data_emissao": null
+      }
+    },
+    {
+      "data_referencia": "2026-12-09",
+      "ao_vivo": true,
+      "z_2026": {
+        "MAO": -1.18,
+        "BOR": -0.07,
+        "MNC": -1.18,
+        "ITA": -1.19
+      },
+      "analogos_top": [
+        {
+          "ano": 2024,
+          "peso": 0.198
+        },
+        {
+          "ano": 2016,
+          "peso": 0.184
+        },
+        {
+          "ano": 2023,
+          "peso": 0.171
+        },
+        {
+          "ano": 2022,
+          "peso": 0.132
+        }
+      ],
+      "projecao_cmr_2026": {
+        "central": 9.94,
+        "pessimista": 8.13,
+        "otimista": 10.99
+      },
+      "ita_min_central": 4.2,
+      "cruzamento_cmr11": {
+        "central": "2026-12-09",
+        "cedo": "2026-12-09",
+        "tarde": "2026-12-09"
+      },
+      "restricao": {
+        "p10": "2026-12-09",
+        "p50": "2026-12-09",
+        "p90": "2026-12-09",
+        "prob": 1,
+        "ano_analogo": 2024
+      },
+      "esperanca_ponderada": {
+        "delta_pct_2025": -0.0112,
+        "teu": 538742
+      },
+      "cmr_atual": 9.04,
+      "cota_ita_atual": 3,
       "contexto": {
         "sgb_numero": null,
         "enso_status": null,
