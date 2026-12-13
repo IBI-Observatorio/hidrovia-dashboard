@@ -27,6 +27,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Deploy key: a regra da main só libera deploy keys; o push dispara o deploy.yml.
+          ssh-key: ${{ secrets.BOT_DEPLOY_KEY }}
 
       - name: Checa saúde da API ANTAQ
         run: |
@@ -58,6 +61,11 @@ jobs:
 
       - name: Gera series-tendencia.json (médias móveis)
         run: node scripts/gera-series-tendencia.mjs
+        env:
+          ANTAQ_API_URL: ${{ vars.ANTAQ_API_URL || 'https://antaq-api-production.up.railway.app' }}
+
+      - name: Gera cabotagem-offshore.json (indicador 32)
+        run: node scripts/gera-cabotagem-offshore.mjs
         env:
           ANTAQ_API_URL: ${{ vars.ANTAQ_API_URL || 'https://antaq-api-production.up.railway.app' }}
 

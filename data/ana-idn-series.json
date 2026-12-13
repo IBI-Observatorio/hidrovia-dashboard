@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-09-22T14:20:47.875Z",
+  "gerado_em": "2026-12-08T21:46:01.821Z",
   "serie": [
     {
       "data": "2016-01-07",
@@ -4109,6 +4109,391 @@
     {
       "data": "2026-09-22",
       "idn": 1.177,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-23",
+      "idn": 1.151,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-24",
+      "idn": 1.144,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-25",
+      "idn": 1.139,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-26",
+      "idn": 1.136,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-27",
+      "idn": 1.171,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-28",
+      "idn": 1.175,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-29",
+      "idn": 1.319,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-09-30",
+      "idn": 1.131,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-01",
+      "idn": 1.109,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-02",
+      "idn": 1.141,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-03",
+      "idn": 1.115,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-04",
+      "idn": 1.049,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-05",
+      "idn": 0.981,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-06",
+      "idn": 0.899,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-07",
+      "idn": 0.796,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-08",
+      "idn": 0.726,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-09",
+      "idn": 0.658,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-10",
+      "idn": 0.606,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-11",
+      "idn": 0.548,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-12",
+      "idn": 0.496,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-13",
+      "idn": 0.449,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-14",
+      "idn": 0.405,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-15",
+      "idn": 0.355,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-16",
+      "idn": 0.314,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-17",
+      "idn": 0.277,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-18",
+      "idn": 0.246,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-19",
+      "idn": 0.228,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-20",
+      "idn": 0.229,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-21",
+      "idn": 0.119,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-22",
+      "idn": 0.133,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-23",
+      "idn": 0.166,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-24",
+      "idn": 0.2,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-25",
+      "idn": 0.253,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-26",
+      "idn": 0.304,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-27",
+      "idn": 0.341,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-28",
+      "idn": 0.366,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-29",
+      "idn": 0.384,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-30",
+      "idn": 0.464,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-10-31",
+      "idn": 0.4,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-01",
+      "idn": 0.416,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-02",
+      "idn": 0.447,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-03",
+      "idn": 0.396,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-04",
+      "idn": 0.514,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-05",
+      "idn": 0.546,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-06",
+      "idn": 0.55,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-07",
+      "idn": 0.619,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-08",
+      "idn": 0.614,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-09",
+      "idn": 0.599,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-10",
+      "idn": 0.581,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-11",
+      "idn": 0.558,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-12",
+      "idn": 0.526,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-13",
+      "idn": 0.5,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-14",
+      "idn": 0.468,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-15",
+      "idn": 0.432,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-16",
+      "idn": 0.408,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-17",
+      "idn": 0.383,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-18",
+      "idn": 0.362,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-19",
+      "idn": 0.35,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-20",
+      "idn": 0.346,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-21",
+      "idn": 0.35,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-22",
+      "idn": 0.355,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-23",
+      "idn": 0.355,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-24",
+      "idn": 0.348,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-25",
+      "idn": 0.352,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-26",
+      "idn": 0.347,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-27",
+      "idn": 0.344,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-28",
+      "idn": 0.339,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-29",
+      "idn": 0.307,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-11-30",
+      "idn": 0.292,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-01",
+      "idn": 0.279,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-02",
+      "idn": 0.33,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-03",
+      "idn": 0.233,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-04",
+      "idn": 0.214,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-05",
+      "idn": 0.197,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-06",
+      "idn": 0.188,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-07",
+      "idn": 0.19,
+      "fonte": "ana_api"
+    },
+    {
+      "data": "2026-12-08",
+      "idn": 0.182,
       "fonte": "ana_api"
     }
   ]
