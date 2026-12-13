@@ -9,7 +9,7 @@ produção: repositório MCP_DadosPublicosANTAQ, docs/contas-implantacao.md.
 - /painel-uso — só PAINEL_USO_ADMINS; relatório e bloqueio.
 - /entrar, /callback, /sair — fluxo de login.
 
-## Variáveis (Railway → hidrovia-dashboard → Variables)
+## Variáveis (.env do site na VPS; ver deploy/vps/README.md)
 WORKOS_CLIENT_ID, WORKOS_API_KEY, WORKOS_COOKIE_PASSWORD (32+), NEXT_PUBLIC_WORKOS_REDIRECT_URI
 (https://dados.ibi-observatorio.org/callback), URL_PUBLICA_SITE (https://dados.ibi-observatorio.org),
 CONTAS_API_URL (https://mcp.ibi-observatorio.org), CONTAS_SEGREDO_INTERNO (igual ao da API),
