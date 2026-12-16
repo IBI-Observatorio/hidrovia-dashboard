@@ -1,5 +1,5 @@
-// AUTO-GERADO por scripts/gera-itacoatiara-historico-diario.mjs em 2026-12-08T21:58:17.762Z
-// GIT: 6db9730 (dirty)
+// AUTO-GERADO por scripts/gera-itacoatiara-historico-diario.mjs em 2026-12-16T04:47:03.905Z
+// GIT: 4f456f1 (dirty)
 //
 // Série diária Itacoatiara (16030000) 2016-2026.
 // Fonte: HidroWeb/ANA — data/itacoatiara_hidroweb.csv
@@ -4021,16 +4021,24 @@ export const ITACOATIARA_HISTORICO_DIARIO: Record<number, Record<string, number>
     "2026-12-05": 2.95,
     "2026-12-06": 2.96,
     "2026-12-07": 2.97,
-    "2026-12-08": 2.99
+    "2026-12-08": 2.99,
+    "2026-12-09": 3.02,
+    "2026-12-10": 3.06,
+    "2026-12-11": 3.14,
+    "2026-12-12": 3.22,
+    "2026-12-13": 3.34,
+    "2026-12-14": 3.47,
+    "2026-12-15": 3.63,
+    "2026-12-16": 3.71
   }
 };
 
 export const ITACOATIARA_HISTORICO_DIARIO_META = {
   anos:        [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
   n_anos:      11,
-  n_obs_total: 3995,
+  n_obs_total: 4003,
   fonte:       "HidroWeb/ANA — estação 16030000",
-  gerado_em:   "2026-12-08T21:58:17.764Z",
-  git_sha:     "6db9730e3ea621bf90794aa5b16a6f502986dbeb",
+  gerado_em:   "2026-12-16T04:47:03.906Z",
+  git_sha:     "4f456f1cb65ad462532cd07441981fa3547dca8f",
   git_dirty:   true,
 } as const;
