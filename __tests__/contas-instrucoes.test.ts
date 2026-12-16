@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { exemploCurl, passosClaude } from "@/lib/contas/instrucoes";
+import { exemploCurl, passosClaude, passosInscricao } from "@/lib/contas/instrucoes";
 
 describe("instruções de uso", () => {
   it("curl usa X-API-Key e a origem da documentação", () => {
@@ -11,5 +11,12 @@ describe("instruções de uso", () => {
     const p = passosClaude("https://mcp.exemplo.org/mcp");
     expect(p.join(" ")).toContain("https://mcp.exemplo.org/mcp");
     expect(p.join(" ").toLowerCase()).toContain("google");
+  });
+  it("passos antes do login: inscrição, conector com a URL da MCP e a mesma conta", () => {
+    const p = passosInscricao("https://mcp.exemplo.org/mcp");
+    expect(p).toHaveLength(3);
+    expect(p[0].texto.toLowerCase()).toContain("google");
+    expect(p[1].endereco).toBe("https://mcp.exemplo.org/mcp");
+    expect(p[2].texto).toContain("mesma conta Google");
   });
 });

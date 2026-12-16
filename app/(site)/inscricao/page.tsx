@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { withAuth } from "@workos-inc/authkit-nextjs";
 import BackLink from "@/components/BackLink";
 import BemVindo from "@/components/inscricao/BemVindo";
+import ComoFunciona from "@/components/inscricao/ComoFunciona";
 import FormularioInscricao from "@/components/inscricao/FormularioInscricao";
 import { situacao } from "@/lib/contas/api";
 import { urlDocsApi, urlMcp } from "@/lib/contas/config";
@@ -18,13 +19,12 @@ export default async function Page() {
   const { user } = await withAuth();
   let corpo: React.ReactNode;
   if (!user) {
+    // /entrar (route handler) chama getSignInUrl(): ele grava o cookie PKCE, o que o
+    // AuthKit 4.5 não permite durante a renderização de um Server Component.
     corpo = (
-      <div className="bg-azul-medio rounded-lg p-5 border border-white/10 flex flex-col gap-4">
-        <p className="text-gray-300">Entre com sua conta Google para se inscrever. A inscrição é gratuita e o acesso é liberado na hora.</p>
-        {/* /entrar (route handler) chama getSignInUrl(): ele grava o cookie PKCE, o que o
-            AuthKit 4.5 não permite durante a renderização de um Server Component. */}
-        <a href="/entrar" className="self-start rounded-full bg-gradient-to-r from-ibi-green to-ibi-blue px-6 py-3.5 text-sm font-semibold text-white hover:-translate-y-0.5">Entrar com Google</a>
-      </div>
+      <ComoFunciona urlMcp={urlMcp()} acao={
+        <a href="/entrar" className="inline-block rounded-full bg-gradient-to-r from-ibi-green to-ibi-blue px-6 py-3.5 text-sm font-semibold text-white hover:-translate-y-0.5">Entrar com Google</a>
+      } />
     );
   } else if (user.emailVerified !== true) {
     // A rota /api/inscricao recusa e-mail não verificado (auditoria A-05); avisa antes do formulário.
