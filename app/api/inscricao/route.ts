@@ -1,5 +1,5 @@
 // Inscrição na MCP/API do Observatório (spec 2026-09-28-login-e-inscricao).
-// POST /api/inscricao  body: { nome, instituicao, cargo, finalidade, aceite }
+// POST /api/inscricao  body: { nome, instituicao, cargo, finalidade, aceite, aceita_novidades }
 // Quem inscreve é a SESSÃO (withAuth): workos_user_id e email nunca vêm do navegador.
 import { withAuth } from "@workos-inc/authkit-nextjs";
 import { NextResponse } from "next/server";
@@ -32,7 +32,9 @@ export async function POST(request: Request) {
                                        { status: 503, headers: SEM_CACHE });
   try {
     const r = await inscrever({ ...v.dados, workos_user_id: user.id, email: user.email,
-                                termo_versao: termo });
+                                termo_versao: termo,
+                                // Consentimento: só true explícito vale (opcional, não bloqueia a inscrição).
+                                aceita_novidades: corpo.aceita_novidades === true });
     return NextResponse.json({ ok: true, novo: r.novo, chave: r.chave }, { headers: SEM_CACHE });
   } catch (e) {
     console.error("[inscricao]", e instanceof ErroContas ? e.status : e);

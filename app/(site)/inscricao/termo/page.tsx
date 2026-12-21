@@ -27,16 +27,17 @@ export default function Termo() {
 
       <h2 className={H}>3. Dados pessoais tratados</h2>
       <ul className={`${S} list-disc pl-5`}>
-        <li>Da inscrição: nome, e-mail da conta Google, instituição, cargo, finalidade de uso, data da inscrição e versão do termo aceita.</li>
+        <li>Da inscrição: nome, e-mail da conta Google, instituição, cargo, finalidade de uso, data da inscrição, versão do termo aceita e, se você marcar essa opção, a data em que aceitou receber a newsletter e as dicas de uso.</li>
         <li>Do uso: a cada consulta, a ferramenta ou rota chamada, os parâmetros da consulta (sem os textos livres, como nomes pesquisados, e com CPF, e-mail, telefone, CEP e endereço omitidos), data e hora, tempo de resposta e resultado.</li>
         <li>Uso sem inscrição: no período anterior à inscrição obrigatória, o uso anônimo é registrado com um código derivado da rede de origem, sem guardar o endereço IP.</li>
       </ul>
 
       <h2 className={H}>4. Para que usamos</h2>
       <p className={S}>Para controlar o acesso, prevenir abuso, produzir estatísticas de uso, melhorar o serviço e, eventualmente, contatar você sobre ele. Bases legais (LGPD, art. 7º): execução deste termo (inciso V) e legítimo interesse do IBI na operação e segurança do serviço (inciso IX). Não vendemos nem cedemos seus dados.</p>
+      <p className={`${S} mt-3`}>Se você marcar a opção na inscrição, também enviaremos por e-mail a newsletter do Observatório e dicas para uso do MCP. Essa opção é livre e depende só do seu consentimento (LGPD, art. 7º, inciso I): você pode retirá-lo quando quiser pelo contato da seção 7, sem perder o acesso aos dados.</p>
 
       <h2 className={H}>5. Com quem compartilhamos</h2>
-      <p className={S}>Com os operadores estritamente necessários: o provedor de autenticação (WorkOS), o de envio de e-mail (Resend), usado apenas para relatórios internos da equipe do IBI, e o de hospedagem. Todos atuam em nome do IBI.</p>
+      <p className={S}>Com os operadores estritamente necessários: o provedor de autenticação (WorkOS), o de envio de e-mail (Resend), usado para relatórios internos da equipe do IBI e, para quem aceitou, para a newsletter e as dicas de uso, e o de hospedagem. Todos atuam em nome do IBI.</p>
 
       <h2 className={H}>6. Por quanto tempo guardamos</h2>
       <p className={S}>O registro de uso é guardado por 12 meses e depois apagado. Os dados da inscrição ficam enquanto a inscrição estiver ativa.</p>

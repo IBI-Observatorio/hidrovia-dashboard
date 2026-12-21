@@ -74,7 +74,8 @@ async function chamar<T>(caminho: string, init: { method?: string; body?: unknow
 export const situacao = (id: string) =>
   chamar<Situacao>(`/interno/inscritos/por-workos/${encodeURIComponent(id)}`);
 
-export const inscrever = (d: CamposInscricao & { workos_user_id: string; email: string; termo_versao: string }) =>
+export const inscrever = (d: CamposInscricao & { workos_user_id: string; email: string; termo_versao: string;
+                                                aceita_novidades: boolean }) =>
   chamar<{ inscrito_id: number; novo: boolean; chave: string | null }>(
     "/interno/inscricao", { method: "POST", body: d });
 

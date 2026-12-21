@@ -72,6 +72,15 @@ describe("POST /api/inscricao", () => {
     expect(enviado.termo_versao).toBe("2026-09-28");
     expect(JSON.stringify(enviado)).not.toContain("invasor");
   });
+  it("newsletter é opcional: só true explícito vai como aceite", async () => {
+    for (const [marcado, esperado] of [[undefined, false], [false, false], ["true", false], [true, true]]) {
+      mockWithAuth.mockResolvedValue(usuario());
+      mockInscrever.mockResolvedValue({ inscrito_id: 1, novo: true, chave: "ibi_k" });
+      const r = await postInscricao(req({ ...form, aceita_novidades: marcado }));
+      expect(r.status).toBe(200);
+      expect(mockInscrever.mock.lastCall?.[0].aceita_novidades).toBe(esperado);
+    }
+  });
   it("400 com corpo inválido ou que não é JSON, com no-store", async () => {
     mockWithAuth.mockResolvedValue(usuario());
     const a = await postInscricao(req({ ...form, nome: "" }));

@@ -1,5 +1,6 @@
 "use client";
-// Formulário de inscrição: quatro campos obrigatórios + aceite do termo.
+// Formulário de inscrição: quatro campos obrigatórios + aceite do termo + opção (desligada por
+// padrão: é consentimento) de receber a newsletter e as dicas de uso.
 // Envia a /api/inscricao; a chave da API volta UMA vez e é mostrada no BemVindo.
 import { useState } from "react";
 import { LIMITES, validarInscricao, type CamposInscricao } from "@/lib/contas/validacao";
@@ -18,6 +19,7 @@ export default function FormularioInscricao(props: {
   const [campos, setCampos] = useState<CamposInscricao>(
     { nome: props.nomeInicial, instituicao: "", cargo: "", finalidade: "" });
   const [aceite, setAceite] = useState(false);
+  const [novidades, setNovidades] = useState(false);
   const [erros, setErros] = useState<Erros>({});
   const [erroGeral, setErroGeral] = useState("");
   const [enviando, setEnviando] = useState(false);
@@ -36,7 +38,7 @@ export default function FormularioInscricao(props: {
     try {
       const r = await fetch("/api/inscricao", { method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...v.dados, aceite }) });
+        body: JSON.stringify({ ...v.dados, aceite, aceita_novidades: novidades }) });
       const j = await r.json();
       if (j.ok) setPronto({ chave: j.chave });
       else if (j.erros) setErros(j.erros);
@@ -68,6 +70,11 @@ export default function FormularioInscricao(props: {
           </label>
         );
       })}
+      <label className="flex items-center gap-3 text-sm text-gray-300 cursor-pointer">
+        <input type="checkbox" role="switch" checked={novidades} onChange={(e) => setNovidades(e.target.checked)} className="peer sr-only" />
+        <span aria-hidden="true" className="relative flex-none h-6 w-11 rounded-full bg-white/20 transition-colors after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-transform peer-checked:bg-ibi-green peer-checked:after:translate-x-5 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ibi-blue" />
+        <span>Quero receber por e-mail a newsletter do Observatório e dicas para uso do MCP (opcional).</span>
+      </label>
       <label className="flex items-start gap-2 text-sm text-gray-300">
         <input type="checkbox" checked={aceite} onChange={(e) => setAceite(e.target.checked)} className="mt-1" />
         <span>Li e aceito o <a href="/inscricao/termo" target="_blank" className="text-ibi-blue underline">termo de uso e aviso de privacidade</a>.</span>
