@@ -6,6 +6,7 @@ import BackLink from "@/components/BackLink";
 import BemVindo from "@/components/inscricao/BemVindo";
 import ComoFunciona from "@/components/inscricao/ComoFunciona";
 import FormularioInscricao from "@/components/inscricao/FormularioInscricao";
+import Novidades from "@/components/inscricao/Novidades";
 import NovoTermo from "@/components/inscricao/NovoTermo";
 import { situacao } from "@/lib/contas/api";
 import { termoVersao, urlDocsApi, urlMcp } from "@/lib/contas/config";
@@ -38,6 +39,7 @@ export default async function Page() {
       const termo = termoVersao();
       corpo = (
         <>
+          <Novidades aceitaInicial={s.aceita_novidades === true} />
           {termo && s.termo_versao !== termo && <NovoTermo versao={termo} />}
           <BemVindo nome={s.nome} urlMcp={urlMcp()} urlDocs={urlDocsApi()} chavePrefixo={s.chave_prefixo} />
         </>
