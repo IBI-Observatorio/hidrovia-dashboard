@@ -5,19 +5,21 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("@workos-inc/authkit-nextjs", () => ({ withAuth: vi.fn() }));
 vi.mock("@/lib/contas/api", async (importar) => {
   const real = await importar<typeof import("@/lib/contas/api")>();
-  return { ...real, inscrever: vi.fn(), novaChave: vi.fn(), definirBloqueio: vi.fn() };
+  return { ...real, inscrever: vi.fn(), situacao: vi.fn(), novaChave: vi.fn(), definirBloqueio: vi.fn() };
 });
 
 import { withAuth } from "@workos-inc/authkit-nextjs";
-import { definirBloqueio, ErroContas, inscrever, novaChave } from "@/lib/contas/api";
+import { definirBloqueio, ErroContas, inscrever, novaChave, situacao } from "@/lib/contas/api";
 import { POST as postInscricao } from "@/app/api/inscricao/route";
 import { POST as postChave } from "@/app/api/inscricao/chave/route";
+import { POST as postTermo } from "@/app/api/inscricao/termo/route";
 import { POST as postBloqueio } from "@/app/api/painel-uso/bloqueio/route";
 
 const SITE = "https://dados.exemplo.org";
 const mockWithAuth = vi.mocked(withAuth);
 const mockInscrever = vi.mocked(inscrever);
 const mockNovaChave = vi.mocked(novaChave);
+const mockSituacao = vi.mocked(situacao);
 const mockBloqueio = vi.mocked(definirBloqueio);
 
 const usuario = (extra: Record<string, unknown> = {}) =>
@@ -119,6 +121,43 @@ describe("POST /api/inscricao", () => {
       semCache(r);
     }
     expect(mockWithAuth).not.toHaveBeenCalled();
+    expect(mockInscrever).not.toHaveBeenCalled();
+  });
+});
+
+describe("POST /api/inscricao/termo", () => {
+  const corpo = { versao: "2026-09-28" };
+  const inscrito = { inscrito: true as const, inscrito_id: 1, email: "antigo@exemplo.org", nome: "Pessoa Teste",
+                     instituicao: "Instituto X", cargo: "Analista", finalidade: "Pesquisa sobre portos",
+                     termo_versao: "2026-01-01", bloqueado: false, chave_prefixo: "ibi_abc" };
+  it("regrava a inscrição da sessão com a versão atual, sem tocar na opção da newsletter", async () => {
+    mockWithAuth.mockResolvedValue(usuario());
+    mockSituacao.mockResolvedValue(inscrito);
+    mockInscrever.mockResolvedValue({ inscrito_id: 1, novo: false, chave: null });
+    const r = await postTermo(req({ ...corpo, workos_user_id: "user_invasor" }));
+    expect(r.status).toBe(200);
+    semCache(r);
+    expect(mockSituacao).toHaveBeenCalledWith("user_sessao");
+    expect(mockInscrever.mock.calls[0][0]).toEqual({ nome: "Pessoa Teste", instituicao: "Instituto X",
+      cargo: "Analista", finalidade: "Pesquisa sobre portos", workos_user_id: "user_sessao",
+      email: "pessoa@exemplo.org", termo_versao: "2026-09-28" });
+  });
+  it("não grava sem sessão, com e-mail não verificado, versão velha, origem errada ou sem inscrição", async () => {
+    const casos = [
+      { s: semUsuario(), r: req(corpo), status: 401 },
+      { s: usuario({ emailVerified: false }), r: req(corpo), status: 403 },
+      { s: usuario(), r: req({ versao: "2026-01-01" }), status: 409 },
+      { s: usuario(), r: req("{quebrado", {}, true), status: 409 },
+      { s: usuario(), r: req(corpo, { origin: "https://evil.example" }), status: 403 },
+      { s: usuario(), r: req(corpo), status: 404 },
+    ];
+    mockSituacao.mockResolvedValue({ inscrito: false });
+    for (const c of casos) {
+      mockWithAuth.mockResolvedValue(c.s);
+      const r = await postTermo(c.r);
+      expect(r.status).toBe(c.status);
+      semCache(r);
+    }
     expect(mockInscrever).not.toHaveBeenCalled();
   });
 });

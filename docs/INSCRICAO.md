@@ -15,9 +15,13 @@ WORKOS_CLIENT_ID, WORKOS_API_KEY, WORKOS_COOKIE_PASSWORD (32+), NEXT_PUBLIC_WORK
 CONTAS_API_URL (https://mcp.ibi-observatorio.org), CONTAS_SEGREDO_INTERNO (igual ao da API),
 PAINEL_USO_ADMINS, URL_MCP_PUBLICA, TERMO_VERSAO, CONTATO_PRIVACIDADE.
 
-Valores do termo aprovado pelo Bruno em 23/10/2026: `TERMO_VERSAO=2026-10-23`,
+Valores do termo aprovado pelo Bruno (23/10/2026; frase do texto das buscas em 21/12/2026):
+`TERMO_VERSAO=2026-12-21`,
 `CONTATO_PRIVACIDADE=observatorio@ibinfraestrutura.org.br`. Mudar o texto de
 `app/(site)/inscricao/termo/page.tsx` exige nova aprovação e nova `TERMO_VERSAO`.
+
+Quem se inscreveu com versão anterior vê em /inscricao o aviso do novo termo (POST
+/api/inscricao/termo). A API só guarda o texto das buscas de quem aceitou 2026-12-21 ou posterior.
 
 URL_PUBLICA_SITE é OBRIGATÓRIA em produção: as rotas POST (/api/inscricao, /api/inscricao/chave,
 /api/painel-uso/bloqueio) só aceitam Origin igual à origem dela e Content-Type application/json
