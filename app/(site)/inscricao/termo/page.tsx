@@ -1,5 +1,5 @@
 // Termo de uso e aviso de privacidade da inscrição. Texto APROVADO pelo Bruno em 23/10/2026
-// (versão 2026-10-23); a frase do texto das buscas, em 21/12/2026 (versão 2026-12-21). A API só guarda
+// (versão 2026-10-23); as frases do texto das buscas e do e-mail, em 21/12/2026 (versão 2026-12-21). A API só guarda
 // esse texto de quem aceitou 2026-12-21 ou posterior (core/uso.py, TERMO_COM_TEXTO). Mudar o texto exige nova aprovação e nova TERMO_VERSAO. A versão em vigor vem
 // de TERMO_VERSAO e é gravada em cada inscrição (contas.inscrito.termo_versao).
 import type { Metadata } from "next";
@@ -37,7 +37,7 @@ export default function Termo() {
       <p className={S}>Para controlar o acesso, prevenir abuso, produzir estatísticas de uso, melhorar o serviço e, eventualmente, contatar você sobre ele. Bases legais (LGPD, art. 7º): execução deste termo (inciso V) e legítimo interesse do IBI na operação e segurança do serviço (inciso IX). Não vendemos nem cedemos seus dados.</p>
 
       <h2 className={H}>5. Com quem compartilhamos</h2>
-      <p className={S}>Com os operadores estritamente necessários: o provedor de autenticação (WorkOS), o de envio de e-mail (Resend), usado apenas para relatórios internos da equipe do IBI, e o de hospedagem. Todos atuam em nome do IBI.</p>
+      <p className={S}>Com os operadores estritamente necessários: o provedor de autenticação (WorkOS), o de envio de e-mail (Resend), usado para relatórios internos da equipe do IBI e, para quem aceitou, para a newsletter e as dicas de uso, e o de hospedagem. Todos atuam em nome do IBI.</p>
 
       <h2 className={H}>6. Por quanto tempo guardamos</h2>
       <p className={S}>O registro de uso é guardado por 12 meses e depois apagado. Os dados da inscrição ficam enquanto a inscrição estiver ativa.</p>
