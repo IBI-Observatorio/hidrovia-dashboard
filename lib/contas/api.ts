@@ -18,7 +18,7 @@ export type Situacao =
   | { inscrito: false }
   | { inscrito: true; inscrito_id: number; email: string; nome: string; instituicao: string;
       cargo: string; finalidade: string; termo_versao: string; bloqueado: boolean;
-      chave_prefixo: string | null };
+      chave_prefixo: string | null; aceita_novidades: boolean };
 
 export type InscritoRelatorio = {
   inscrito_id: number; nome: string; email: string; instituicao: string; cargo: string;

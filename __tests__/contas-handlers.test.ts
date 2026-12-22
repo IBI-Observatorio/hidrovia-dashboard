@@ -12,6 +12,7 @@ import { withAuth } from "@workos-inc/authkit-nextjs";
 import { definirBloqueio, ErroContas, inscrever, novaChave, situacao } from "@/lib/contas/api";
 import { POST as postInscricao } from "@/app/api/inscricao/route";
 import { POST as postChave } from "@/app/api/inscricao/chave/route";
+import { POST as postNovidades } from "@/app/api/inscricao/novidades/route";
 import { POST as postTermo } from "@/app/api/inscricao/termo/route";
 import { POST as postBloqueio } from "@/app/api/painel-uso/bloqueio/route";
 
@@ -129,7 +130,8 @@ describe("POST /api/inscricao/termo", () => {
   const corpo = { versao: "2026-09-28" };
   const inscrito = { inscrito: true as const, inscrito_id: 1, email: "antigo@exemplo.org", nome: "Pessoa Teste",
                      instituicao: "Instituto X", cargo: "Analista", finalidade: "Pesquisa sobre portos",
-                     termo_versao: "2026-01-01", bloqueado: false, chave_prefixo: "ibi_abc" };
+                     termo_versao: "2026-01-01", bloqueado: false, chave_prefixo: "ibi_abc",
+                     aceita_novidades: false };
   it("regrava a inscrição da sessão com a versão atual, sem tocar na opção da newsletter", async () => {
     mockWithAuth.mockResolvedValue(usuario());
     mockSituacao.mockResolvedValue(inscrito);
@@ -155,6 +157,44 @@ describe("POST /api/inscricao/termo", () => {
     for (const c of casos) {
       mockWithAuth.mockResolvedValue(c.s);
       const r = await postTermo(c.r);
+      expect(r.status).toBe(c.status);
+      semCache(r);
+    }
+    expect(mockInscrever).not.toHaveBeenCalled();
+  });
+});
+
+describe("POST /api/inscricao/novidades", () => {
+  const inscrito = { inscrito: true as const, inscrito_id: 1, email: "antigo@exemplo.org", nome: "Pessoa Teste",
+                     instituicao: "Instituto X", cargo: "Analista", finalidade: "Pesquisa sobre portos",
+                     termo_versao: "2026-01-01", bloqueado: false, chave_prefixo: "ibi_abc",
+                     aceita_novidades: false };
+  it("grava a resposta da sessão e mantém a versão do termo já aceita", async () => {
+    for (const aceita of [true, false]) {
+      mockWithAuth.mockResolvedValue(usuario());
+      mockSituacao.mockResolvedValue(inscrito);
+      mockInscrever.mockResolvedValue({ inscrito_id: 1, novo: false, chave: null });
+      const r = await postNovidades(req({ aceita, workos_user_id: "user_invasor" }));
+      expect(r.status).toBe(200);
+      semCache(r);
+      expect(mockInscrever.mock.lastCall?.[0]).toEqual({ nome: "Pessoa Teste", instituicao: "Instituto X",
+        cargo: "Analista", finalidade: "Pesquisa sobre portos", workos_user_id: "user_sessao",
+        email: "pessoa@exemplo.org", termo_versao: "2026-01-01", aceita_novidades: aceita });
+    }
+  });
+  it("não grava sem sessão, e-mail não verificado, resposta inválida, origem errada ou sem inscrição", async () => {
+    const casos = [
+      { s: semUsuario(), r: req({ aceita: true }), status: 401 },
+      { s: usuario({ emailVerified: false }), r: req({ aceita: true }), status: 403 },
+      { s: usuario(), r: req({ aceita: "true" }), status: 400 },
+      { s: usuario(), r: req("{quebrado", {}, true), status: 400 },
+      { s: usuario(), r: req({ aceita: true }, { origin: "https://evil.example" }), status: 403 },
+      { s: usuario(), r: req({ aceita: true }), status: 404 },
+    ];
+    mockSituacao.mockResolvedValue({ inscrito: false });
+    for (const c of casos) {
+      mockWithAuth.mockResolvedValue(c.s);
+      const r = await postNovidades(c.r);
       expect(r.status).toBe(c.status);
       semCache(r);
     }
