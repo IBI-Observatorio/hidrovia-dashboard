@@ -1,5 +1,6 @@
-// Termo de uso e aviso de privacidade da inscrição. Texto APROVADO pelo Bruno em 23/10/2026 como
-// versão 2026-10-23. Mudar o texto exige nova aprovação e nova TERMO_VERSAO. A versão em vigor vem
+// Termo de uso e aviso de privacidade da inscrição. Texto APROVADO pelo Bruno em 23/10/2026
+// (versão 2026-10-23); a frase do texto das buscas, em 21/12/2026 (versão 2026-12-21). A API só guarda
+// esse texto de quem aceitou 2026-12-21 ou posterior (core/uso.py, TERMO_COM_TEXTO). Mudar o texto exige nova aprovação e nova TERMO_VERSAO. A versão em vigor vem
 // de TERMO_VERSAO e é gravada em cada inscrição (contas.inscrito.termo_versao).
 import type { Metadata } from "next";
 import BackLink from "@/components/BackLink";
@@ -28,7 +29,7 @@ export default function Termo() {
       <h2 className={H}>3. Dados pessoais tratados</h2>
       <ul className={`${S} list-disc pl-5`}>
         <li>Da inscrição: nome, e-mail da conta Google, instituição, cargo, finalidade de uso, data da inscrição e versão do termo aceita.</li>
-        <li>Do uso: a cada consulta, a ferramenta ou rota chamada, os parâmetros da consulta (sem os textos livres, como nomes pesquisados, e com CPF, e-mail, telefone, CEP e endereço omitidos), data e hora, tempo de resposta e resultado.</li>
+        <li>Do uso: a cada consulta, a ferramenta ou rota chamada, os parâmetros da consulta, inclusive o texto das buscas, que usamos para melhorar o serviço (com CPF, e-mail, telefone, CEP e endereço omitidos), data e hora, tempo de resposta e resultado.</li>
         <li>Uso sem inscrição: no período anterior à inscrição obrigatória, o uso anônimo é registrado com um código derivado da rede de origem, sem guardar o endereço IP.</li>
       </ul>
 

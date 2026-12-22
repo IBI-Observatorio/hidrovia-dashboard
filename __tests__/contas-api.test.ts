@@ -22,7 +22,9 @@ describe("cliente /interno", () => {
       new Response(JSON.stringify({ inscrito_id: 1, novo: true, chave: "ibi_x" })));
     vi.stubGlobal("fetch", fetchFalso);
     const r = await inscrever({ workos_user_id: "u", email: "a@b.org", termo_versao: "v",
-      nome: "N N", instituicao: "I I", cargo: "C C", finalidade: "F".repeat(10) });
+      nome: "N N", instituicao: "I I", cargo: "C C", finalidade: "F".repeat(10),
+      aceita_novidades: true });
+    expect(JSON.parse(fetchFalso.mock.calls[0][1].body).aceita_novidades).toBe(true);
     expect(r.chave).toBe("ibi_x");
     expect(fetchFalso.mock.calls[0][1].method).toBe("POST");
   });

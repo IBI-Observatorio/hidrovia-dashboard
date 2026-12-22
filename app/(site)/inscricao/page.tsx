@@ -6,8 +6,9 @@ import BackLink from "@/components/BackLink";
 import BemVindo from "@/components/inscricao/BemVindo";
 import ComoFunciona from "@/components/inscricao/ComoFunciona";
 import FormularioInscricao from "@/components/inscricao/FormularioInscricao";
+import NovoTermo from "@/components/inscricao/NovoTermo";
 import { situacao } from "@/lib/contas/api";
-import { urlDocsApi, urlMcp } from "@/lib/contas/config";
+import { termoVersao, urlDocsApi, urlMcp } from "@/lib/contas/config";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -34,7 +35,13 @@ export default async function Page() {
     if (s.inscrito && s.bloqueado) {
       corpo = <p className="text-vermelho">Esta conta está bloqueada. Escreva para o contato indicado no termo de uso.</p>;
     } else if (s.inscrito) {
-      corpo = <BemVindo nome={s.nome} urlMcp={urlMcp()} urlDocs={urlDocsApi()} chavePrefixo={s.chave_prefixo} />;
+      const termo = termoVersao();
+      corpo = (
+        <>
+          {termo && s.termo_versao !== termo && <NovoTermo versao={termo} />}
+          <BemVindo nome={s.nome} urlMcp={urlMcp()} urlDocs={urlDocsApi()} chavePrefixo={s.chave_prefixo} />
+        </>
+      );
     } else {
       const nome = [user.firstName, user.lastName].filter(Boolean).join(" ");
       corpo = <FormularioInscricao nomeInicial={nome} email={user.email} urlMcp={urlMcp()} urlDocs={urlDocsApi()} />;
