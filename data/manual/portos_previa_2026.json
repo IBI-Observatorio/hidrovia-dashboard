@@ -1,0 +1,2903 @@
+{
+ "gerado_em": "2026-12-23T16:44:34",
+ "metodo": "Valor de 2026 publicado pela autoridade portuária (site/boletim). Onde o site junta naturezas, repartido pela participação na ANTAQ do mesmo mês de 2025.",
+ "aviso": "Mai–nov/2026: número publicado pela autoridade portuária, não pela ANTAQ (estatístico fora do ar). Pode incluir terminais que a ANTAQ conta à parte.",
+ "pontos": [
+  {
+   "porto": "Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 3.9825,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.356,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 7.0957,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 1.4974,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 4.1221,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.433,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 7.389,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 1.6587,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 3.9144,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.4738,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 7.5882,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 1.4874,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 4.1949,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.4424,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 7.292,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 1.4428,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 4.1939,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.4101,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 6.0745,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "Santos",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 1.6411,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF): FL.24 (porto) menos FL.22 (terminais de uso privativo)"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 1.3948,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.3639,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 1.2874,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.4028,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 1.3128,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.513,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 1.2541,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.4023,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 1.3604,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "DP World Santos",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.4198,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 1.1595,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.03,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 1.2169,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.015,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 1.0352,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.0147,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.9386,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.0326,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Terminal Integrador Portuário Luiz Antonio Mesquita - TIPLAM",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.8924,
+   "est": true,
+   "fonte": "APS — Mensário Estatístico (PDF), FL.22 terminais de uso privativo"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.198,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 1.431,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 3.6998,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.7932,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.203,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 1.4916,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 3.1264,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.7542,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.1551,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 1.6341,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 3.7044,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.9029,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.1976,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 1.4837,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 3.451,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.8851,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.229,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 1.5502,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 2.5805,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.976,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.1524,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 1.6998,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 3.0749,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.9826,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.1788,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 1.5972,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 3.1497,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Paranaguá",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.811,
+   "est": true,
+   "fonte": "APPA — Relatório mensal (PDF), resumo por natureza"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.005,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.5369,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.162,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.1153,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0122,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.5764,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.1057,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.0046,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.4939,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.095,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.5719,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.2363,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.001,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.3677,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 0.1275,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.0038,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.5537,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 0.1503,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.0138,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Salvador",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.5072,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.2976,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.4009,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.2123,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.4799,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.3199,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.4934,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.3081,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.4904,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.0708,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.7268,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 0.2617,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.4876,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 0.2084,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.4518,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Aratu",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Codeba — maio por espécie de carga (site); jun–nov total do porto (informado pela Codeba, 23/12/2026), repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.3255,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.7471,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.0054,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.6977,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.2218,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.6715,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.0072,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.7318,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.3879,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.6648,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.6013,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.296,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.8076,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.0073,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.6692,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.3,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.8826,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Terminal Portuário do Pecém",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.5531,
+   "est": true,
+   "fonte": "Complexo do Pecém — relatório estatístico set/2026, p.9 (por natureza)"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 2.8481,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.121,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 2.3649,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.148,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 2.385,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.5473,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 2.1496,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.4292,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 1.5334,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.2808,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 1.9826,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.8661,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 2.8426,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Porto Sudeste do Brasil S/A",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.2685,
+   "est": true,
+   "fonte": "Porto Sudeste (informado pelo terminal, 16/12/2026), em toneladas"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.2983,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.1301,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.1167,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.2103,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.2918,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.1158,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.0974,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.2759,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.2719,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.1441,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.0945,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.3823,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.3174,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0924,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.0992,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.4128,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.2363,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.069,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.0989,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.3397,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.3187,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.0862,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.1188,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 0.306,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.2674,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.0625,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.0789,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Vitória",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 0.3659,
+   "est": true,
+   "fonte": "Vports (informado pela autoridade portuária, 16/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.1143,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.3632,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 2.7625,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.1775,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.593,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 2.4378,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.1315,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.7934,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 2.7118,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.1726,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.818,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 2.4749,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.1824,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.7236,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 2.0647,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.1136,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 1.0208,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 1.8843,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.1847,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.7568,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Itaqui",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 1.9581,
+   "est": true,
+   "fonte": "EMAP (informado pela autoridade portuária, 17/12/2026), por natureza"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0861,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.2558,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 1.2904,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.1452,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0624,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.3339,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 1.5291,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.18,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.1122,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.2402,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 1.6007,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.1391,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0822,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.2018,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 1.4388,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.1249,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.0898,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.2022,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 1.3995,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.1189,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.1246,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.2745,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 1.2323,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.0879,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.1622,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.1969,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 1.1297,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Vila do Conde",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.4374,
+   "est": true,
+   "fonte": "CDP (informado pela autoridade portuária, 18/12/2026), por natureza; bauxita e fertilizantes reclassificados de carga geral para granel sólido"
+  },
+  {
+   "porto": "Portonave - Terminais Portuários de Navegantes",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 1.0991,
+   "est": true,
+   "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Portonave - Terminais Portuários de Navegantes",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 1.0432,
+   "est": true,
+   "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Portonave - Terminais Portuários de Navegantes",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.914,
+   "est": true,
+   "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Portonave - Terminais Portuários de Navegantes",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 1.097,
+   "est": true,
+   "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Portonave - Terminais Portuários de Navegantes",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.955,
+   "est": true,
+   "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Portonave - Terminais Portuários de Navegantes",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 1.1412,
+   "est": true,
+   "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Portonave - Terminais Portuários de Navegantes",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.8682,
+   "est": true,
+   "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.2827,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 1.1626,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.3,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.7637,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.4309,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.923,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.2812,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 1.1855,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.419,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.9911,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.399,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 0.9169,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.3606,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "São Francisco do Sul",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 0.9212,
+   "est": true,
+   "fonte": "APSFS — estatística por segmento (maio: site do porto; jun–nov: informado pela autoridade portuária, 16/12/2026)"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.9851,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.1845,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0881,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.0222,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 1.1467,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.2148,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.1026,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.0259,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 1.1929,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.2234,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.1067,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.0269,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 1.1775,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.2205,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.1053,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.0266,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 1.2699,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.2378,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.1136,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.0287,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 1.293,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 0.2422,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.1157,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.0292,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 1.1467,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 0.2148,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.1026,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Rio de Janeiro",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.0259,
+   "est": true,
+   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+  },
+  {
+   "porto": "Terminal Aquaviário de Madre de Deus",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 1.8805,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Madre de Deus",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 1.6437,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Madre de Deus",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 1.8264,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Madre de Deus",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 1.789,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Madre de Deus",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 1.8948,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Madre de Deus",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 1.7892,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Madre de Deus",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 1.7967,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário da Ilha D'Água",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 1.3541,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário da Ilha D'Água",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 1.3131,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário da Ilha D'Água",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 1.4184,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário da Ilha D'Água",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 1.3365,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário da Ilha D'Água",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 1.4368,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário da Ilha D'Água",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 1.4417,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário da Ilha D'Água",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 1.4876,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Angra dos Reis",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 6.4508,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Angra dos Reis",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 6.1361,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Angra dos Reis",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 6.3122,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Angra dos Reis",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 7.0215,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Angra dos Reis",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 5.7149,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Angra dos Reis",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 5.6978,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Angra dos Reis",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 5.8215,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de São Sebastião (Almirante Barroso)",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 5.0006,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de São Sebastião (Almirante Barroso)",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 5.0837,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de São Sebastião (Almirante Barroso)",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 5.1224,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de São Sebastião (Almirante Barroso)",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 5.5597,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de São Sebastião (Almirante Barroso)",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 5.1394,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de São Sebastião (Almirante Barroso)",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 5.4518,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de São Sebastião (Almirante Barroso)",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 4.2577,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Osório",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 1.1176,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Osório",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.998,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Osório",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 1.0752,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Osório",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.8059,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Osório",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 1.0672,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Osório",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 1.2826,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Terminal Aquaviário de Osório",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 1.0443,
+   "est": true,
+   "fonte": "Transpetro — histórico de volumes mensais (ANP Res. 881/2022), modo aquaviário; m³ convertido por densidade do produto"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.9939,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.2384,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.3504,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.7546,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 1.0756,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.1272,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.3805,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.7753,
+   "est": true,
+   "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.5384,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.0249,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.7834,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.0107,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Terbian - Terminal Bianchini",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Portos RS — local de atracação Bianchini (diferença dos acumulados, PDFs 729/730/733); repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.5325,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.0067,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0122,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.0858,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.5036,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0386,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.0872,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.4812,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.0081,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.0172,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.1271,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.4951,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.1417,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.5435,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.0665,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.0871,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 0.4676,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.0156,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.0944,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 0.4524,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.0105,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.024,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Imbituba",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.191,
+   "est": true,
+   "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  }
+ ]
+}
