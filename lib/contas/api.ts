@@ -79,6 +79,9 @@ export const inscrever = (d: CamposInscricao & { workos_user_id: string; email: 
   chamar<{ inscrito_id: number; novo: boolean; chave: string | null }>(
     "/interno/inscricao", { method: "POST", body: d });
 
+export const responderNovidades = (token: string, receber: boolean) =>
+  chamar<{ recebe: boolean }>("/interno/novidades", { method: "POST", body: { token, receber } });
+
 export const novaChave = (id: string) =>
   chamar<{ chave: string; chave_prefixo: string }>(
     "/interno/chave", { method: "POST", body: { workos_user_id: id } });
