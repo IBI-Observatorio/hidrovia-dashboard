@@ -176,6 +176,9 @@ node scripts/merge-portos-previa.mjs data/manual/portos_previa_2026.json
   Rio Grande (Portos RS, mai–jun: diferença dos acumulados por local de atracação, PDFs 729/730/733; sem os TUPs Bianchini, Yara, Bunge e Braskem — o Bianchini entra no Terbian; Yara/Bunge/Braskem ficam fora),
   Salvador e Aratu jun–nov (Codeba, 23/12: só o total por porto, repartido pela ANTAQ 2025; jan–mai bate com o site; se o site publicar o mês, ele tem prioridade),
   São Francisco do Sul (APSFS, maio pelo site e jun–nov informado pelo porto; siderúrgicos + carga geral → carga geral, granel → GS).
+- **Suape:** tabela mensal do site por berço e mercadoria (`/pt/operacoes/movimentacao-de-cargas?filter[mes]=MM&filter[ano]=2026`), somada por
+  natureza em `scrapers/data/suape_jan_nov2026_site.json`. O XLS do site tem erro de escala: ler a página. Nov/2026 = total informado pelo porto (2.860.987 t),
+  repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela. Conferido: jan–nov/2025 = 22,13 Mt no site × 22,02 Mt na ANTAQ.
 - O site pode somar terminais que a ANTAQ conta à parte — o aviso vai no bloco.
 - **Santos:** o Mensário FL.24 é o complexo todo; o FL.22 traz os TUPs (Cutrale, Dow, Usiminas,
   TIPLAM, DP World) por natureza. Santos = FL.24 − FL.22; DP World e TIPLAM entram nas linhas

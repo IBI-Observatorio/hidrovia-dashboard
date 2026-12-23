@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T16:44:34",
+ "gerado_em": "2026-12-23T17:33:28",
  "metodo": "Valor de 2026 publicado pela autoridade portuária (site/boletim). Onde o site junta naturezas, repartido pela participação na ANTAQ do mesmo mês de 2025.",
  "aviso": "Mai–nov/2026: número publicado pela autoridade portuária, não pela ANTAQ (estatístico fora do ar). Pode incluir terminais que a ANTAQ conta à parte.",
  "pontos": [
@@ -2898,6 +2898,230 @@
    "mt": 0.191,
    "est": true,
    "fonte": "SCPar Porto de Imbituba — estatísticas (site), total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 0.1246,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 1.6045,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0431,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.6313,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 0.1409,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 1.6757,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0202,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.6087,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 0.1003,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 1.5976,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.0371,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.629,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 0.1462,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 1.9767,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0219,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.5811,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 0.1633,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 1.7745,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.019,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.4965,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 0.1413,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 2.0373,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.0262,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.5273,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 0.125,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 2.2237,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.0662,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
+  },
+  {
+   "porto": "Suape",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.4461,
+   "est": true,
+   "fonte": "Porto de Suape — movimentação de cargas (site), por natureza; novembro: total informado pelo porto (23/12/2026), repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela"
   }
  ]
 }
