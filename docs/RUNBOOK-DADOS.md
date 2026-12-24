@@ -179,6 +179,8 @@ node scripts/merge-portos-previa.mjs data/manual/portos_previa_2026.json
 - **Suape:** tabela mensal do site por berço e mercadoria (`/pt/operacoes/movimentacao-de-cargas?filter[mes]=MM&filter[ano]=2026`), somada por
   natureza em `scrapers/data/suape_jan_nov2026_site.json`. O XLS do site tem erro de escala: ler a página. Nov/2026 = total informado pelo porto (2.860.987 t),
   repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela. Conferido: jan–nov/2025 = 22,13 Mt no site × 22,02 Mt na ANTAQ.
+- **Itapoá:** o terminal informa contêineres (24/12), não toneladas, e sem restows e shiftings. Toneladas estimadas com 1,65 TEU por unidade,
+  13,4 t por TEU cheio e 2,05 t por TEU vazio, a mesma conversão de mar/abr.
 - O site pode somar terminais que a ANTAQ conta à parte — o aviso vai no bloco.
 - **Santos:** o Mensário FL.24 é o complexo todo; o FL.22 traz os TUPs (Cutrale, Dow, Usiminas,
   TIPLAM, DP World) por natureza. Santos = FL.24 − FL.22; DP World e TIPLAM entram nas linhas

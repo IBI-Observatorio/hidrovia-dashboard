@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T17:33:28",
+ "gerado_em": "2026-12-24T18:48:12",
  "metodo": "Valor de 2026 publicado pela autoridade portuária (site/boletim). Onde o site junta naturezas, repartido pela participação na ANTAQ do mesmo mês de 2025.",
  "aviso": "Mai–nov/2026: número publicado pela autoridade portuária, não pela ANTAQ (estatístico fora do ar). Pode incluir terminais que a ANTAQ conta à parte.",
  "pontos": [
@@ -1930,6 +1930,62 @@
    "mt": 0.8682,
    "est": true,
    "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Porto Itapoá Terminais Portuários",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 1.2575,
+   "est": true,
+   "fonte": "Porto Itapoá (informado pelo terminal, 24/12/2026): contêineres movimentados, sem restows e shiftings; toneladas estimadas (1,65 TEU por unidade; 13,4 t por TEU cheio; 2,05 t por TEU vazio)"
+  },
+  {
+   "porto": "Porto Itapoá Terminais Portuários",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 1.2752,
+   "est": true,
+   "fonte": "Porto Itapoá (informado pelo terminal, 24/12/2026): contêineres movimentados, sem restows e shiftings; toneladas estimadas (1,65 TEU por unidade; 13,4 t por TEU cheio; 2,05 t por TEU vazio)"
+  },
+  {
+   "porto": "Porto Itapoá Terminais Portuários",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 1.3174,
+   "est": true,
+   "fonte": "Porto Itapoá (informado pelo terminal, 24/12/2026): contêineres movimentados, sem restows e shiftings; toneladas estimadas (1,65 TEU por unidade; 13,4 t por TEU cheio; 2,05 t por TEU vazio)"
+  },
+  {
+   "porto": "Porto Itapoá Terminais Portuários",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 1.2655,
+   "est": true,
+   "fonte": "Porto Itapoá (informado pelo terminal, 24/12/2026): contêineres movimentados, sem restows e shiftings; toneladas estimadas (1,65 TEU por unidade; 13,4 t por TEU cheio; 2,05 t por TEU vazio)"
+  },
+  {
+   "porto": "Porto Itapoá Terminais Portuários",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 1.324,
+   "est": true,
+   "fonte": "Porto Itapoá (informado pelo terminal, 24/12/2026): contêineres movimentados, sem restows e shiftings; toneladas estimadas (1,65 TEU por unidade; 13,4 t por TEU cheio; 2,05 t por TEU vazio)"
+  },
+  {
+   "porto": "Porto Itapoá Terminais Portuários",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 1.2302,
+   "est": true,
+   "fonte": "Porto Itapoá (informado pelo terminal, 24/12/2026): contêineres movimentados, sem restows e shiftings; toneladas estimadas (1,65 TEU por unidade; 13,4 t por TEU cheio; 2,05 t por TEU vazio)"
+  },
+  {
+   "porto": "Porto Itapoá Terminais Portuários",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 1.2122,
+   "est": true,
+   "fonte": "Porto Itapoá (informado pelo terminal, 24/12/2026): contêineres movimentados, sem restows e shiftings; toneladas estimadas (1,65 TEU por unidade; 13,4 t por TEU cheio; 2,05 t por TEU vazio)"
   },
   {
    "porto": "São Francisco do Sul",
