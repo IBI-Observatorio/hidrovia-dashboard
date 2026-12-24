@@ -7,7 +7,7 @@
 - Crons do GitHub chamam `vars.SITE_URL`. Detalhes: `deploy/vps/README.md`.
 
 **A maior parte dos dados agora se atualiza sozinha na nuvem** (GitHub Actions →
-Railway). O pipeline local da máquina do Bruno foi **aposentado** (a tarefa do
+VPS). O pipeline local da máquina do Bruno foi **aposentado** (a tarefa do
 Windows `SACEPipelineSemanal` foi removida). Os scripts continuam no repo, mas só
 para **metodologia/backfill manual** — o dia a dia roda automático.
 
@@ -22,7 +22,7 @@ para **metodologia/backfill manual** — o dia a dia roda automático.
 
 ## ⏰ O que roda sozinho (crons na nuvem)
 
-Todos são **GitHub Actions** que disparam uma rota no Railway ou commitam dados.
+Todos são **GitHub Actions** que disparam uma rota na VPS ou commitam dados.
 O schedule só vale a partir da branch `main`. Todos têm botão **Run workflow**
 (disparo manual) na aba Actions.
 
@@ -31,35 +31,35 @@ O schedule só vale a partir da branch `main`. Todos têm botão **Run workflow*
 | **Réguas / níveis** | diário 13:00 | `reguas-diario.yml` | `POST /api/cron/refresh-reguas` → busca ANA ao vivo, grava `ana-diario-cache.json` no volume. Atualiza os cards de cota do `/monitor` |
 | **Série IDN** | terça 10:00 | `idn-semanal.yml` | Roda `atualiza-idn-series.mjs` (API ANA), **commita** `data/ana-idn-series.json` e dispara o deploy. Gráfico IDN histórico |
 | **Série Itacoatiara** | terça 10:20 | `itacoatiara-semanal.yml` | Roda `atualiza-itacoatiara-series.mjs` (API ANA, estação 16030000), faz merge em `data/itacoatiara_hidroweb.csv`, regenera `lib/itacoatiara-historico-diario.ts`, **commita** e dispara o deploy. Alimenta o **ETA por análogos** do topo do `/monitor` (IRC) |
-| **SACE/SGB** | **de hora em hora** terça 17–23h UTC + quarta 0–21h UTC | `sgb-semanal.yml` | `POST /api/cron/refresh-sgb` → Railway raspa `sgb.gov.br`, baixa o PDF do Amazonas, parseia (`parseBoletimSGB`), grava `boletins_sgb_cache.json`. Previsão de cheia. SGB publica em horário irregular (já saiu só às 22h UTC) → tenta de hora em hora até quarta; passadas sem boletim novo saem verdes (dedup). **Quem avisa se a terça foi perdida é o watchdog** (via `/api/health`, não mais o próprio workflow) |
+| **SACE/SGB** | **de hora em hora** terça 17–23h UTC + quarta 0–21h UTC | `sgb-semanal.yml` | `POST /api/cron/refresh-sgb` → a VPS raspa `sgb.gov.br`, baixa o PDF do Amazonas, parseia (`parseBoletimSGB`), grava `boletins_sgb_cache.json`. Previsão de cheia. SGB publica em horário irregular (já saiu só às 22h UTC) → tenta de hora em hora até quarta; passadas sem boletim novo saem verdes (dedup). **Quem avisa se a terça foi perdida é o watchdog** (via `/api/health`, não mais o próprio workflow) |
 | **Insights AI** | terça 11:00 | `insights-semanal.yml` | `POST /api/cron/insights` → dados ao vivo + **DeepSeek** (`deepseek-chat`), grava `insights_ai_cache.json`. Painel de Insights do `/monitor` |
 | **Notícias da home** | segunda 12:00 | `noticias-semanal.yml` | `POST /api/cron/refresh-noticias` → manchetes dos **RSS das fontes** + **DeepSeek** escolhe/redige (URL vem do RSS), grava `noticias_home_cache.json`. Deck "Últimas notícias" da home (`AnticipationRibbon`) |
-| **ENSO** | quinta 17:00 | `enso-mensal.yml` | `POST /api/cron/refresh-enso` → Railway raspa CPC/NOAA, grava `enso_cpc_cache.json`. (Roda toda quinta; idempotente — CPC publica na 2ª quinta) |
+| **ENSO** | quinta 17:00 | `enso-mensal.yml` | `POST /api/cron/refresh-enso` → a VPS raspa CPC/NOAA, grava `enso_cpc_cache.json`. (Roda toda quinta; idempotente — CPC publica na 2ª quinta) |
 | **Briefing** | quarta 13:00 | `briefing-semanal.yml` | `POST /api/cron/briefing` → regenera o briefing editorial da semana, grava `briefings/YYYY-WW.json` no volume |
 | **Portos / ANTAQ** | dia 16, 11:00 | `atualiza-portos.yml` | Roda `gera-portos-series.mjs` + `gera-series-tendencia.mjs` + `gera-cabotagem-offshore.mjs`, **commita** os JSONs |
-| **Deploy** | push na `main` + manual | `deploy.yml` | `railway up`. Tem `workflow_dispatch` (crons que commitam dados disparam ele) |
+| **Deploy** | push na `main` + manual | `deploy.yml` | Imagem no GHCR → VPS, com aprovação no ambiente `production`. Tem `workflow_dispatch` (crons que commitam dados disparam ele) |
 | **Sistema imunológico** | diário 14:00 | `watchdog.yml` | Ver seção abaixo |
 
 > **Por que rotas server-side e não scripts no CI para ENSO/SGB?** O **fetch dos
-> sites externos sai do Railway** (que já acessa ANA/NOAA/SGB sem bloqueio), em vez
+> sites externos sai da VPS** (que já acessa ANA/NOAA/SGB sem bloqueio), em vez
 > dos runners do GitHub. O Actions só dispara. IDN e Portos são exceção: rodam o
 > script no runner e **entregam por commit** (a série/JSON é versionada e o
 > `lerSerieIDN`/páginas leem do repo no build).
 
-### Persistência (volume Railway)
+### Persistência (`/srv/hidrovia/data` na VPS)
 As rotas que gravam cache escrevem em **`DATA_DIR=/data`**, um **volume
-persistente** montado no service web (`hidrovia-dashboard-volume`). Sem ele, o
+persistente** montado no container (`/srv/hidrovia/data`). Sem ele, o
 cache sumiria a cada deploy. Caches no volume: `ana-diario-cache.json`,
 `boletins_sgb_cache.json`, `enso_cpc_cache.json`, `insights_ai_cache.json`,
 `briefings/`. (A série IDN é exceção: vai versionada no git, lida de `cwd/data`.)
 
 ### Secrets / variáveis necessárias
-- **GitHub (repo secrets):** `CRON_SECRET`, `RAILWAY_TOKEN` (escopo de deploy),
+- **GitHub (repo secrets):** `CRON_SECRET`, `VPS_SSH_KEY` (deploy),
   `HIDRO_IDENTIFICADOR`, `HIDRO_SENHA`.
-- **Railway (service web):** `CRON_SECRET`, `DEEPSEEK_API_KEY` (IA: insights, notícias,
+- **VPS (`/srv/hidrovia/.env`):** `CRON_SECRET`, `DEEPSEEK_API_KEY` (IA: insights, notícias,
   supervisor, copiloto — `lib/llm.ts`; migrado da Anthropic em 29/09/2026),
   `HIDRO_IDENTIFICADOR`, `HIDRO_SENHA`, `ADMIN_PASSWORD`, `DATA_DIR=/data` (+ volume).
-- `CRON_SECRET` precisa ser **o mesmo valor** no GitHub e no Railway (as rotas
+- `CRON_SECRET` precisa ser **o mesmo valor** no GitHub e na VPS (as rotas
   validam `Authorization: Bearer $CRON_SECRET`).
 - Para empurrar mudanças em `.github/workflows/**` o token do `git`/`gh` precisa do
   escopo **`workflow`** (`gh auth refresh -s workflow`).
@@ -243,7 +243,7 @@ diário via `/api/cron/refresh-reguas` (`obterDadosDiariosANA` em `lib/cache-ana
 
 ## 🌎 ENSO — automático (quinta)
 
-`enso-mensal.yml` dispara `/api/cron/refresh-enso`: o Railway raspa a ENSO
+`enso-mensal.yml` dispara `/api/cron/refresh-enso`: a VPS raspa a ENSO
 Diagnostic Discussion da CPC/NOAA, parseia status/síntese e grava
 `enso_cpc_cache.json` no volume. Idempotente (não regrava se `data_emissao` igual).
 Consumido por `lerENSOAdvisory()` → `fetchPrevisao2026()`.
@@ -254,7 +254,7 @@ Script CLI equivalente (uso manual): `python scripts/scrape-enso-cpc.py`.
 
 ## 🌧️ SACE / SGB — automático (terça)
 
-`sgb-semanal.yml` dispara `/api/cron/refresh-sgb`: o Railway raspa a listagem de
+`sgb-semanal.yml` dispara `/api/cron/refresh-sgb`: a VPS raspa a listagem de
 boletins do Amazonas em `sace.sgb.gov.br/amazonas_boletins.php` (PDFs em
 `sace.sgb.gov.br/boletins/Amazonas/`; o antigo `www.sgb.gov.br/sace` dá 404 desde
 ~27/10/2026), baixa o PDF mais recente do mês, parseia com
@@ -291,8 +291,8 @@ Script CLI (uso manual/dev, lê caches locais): `node scripts/gera-insights-ai.m
 
 O deck **"Últimas notícias"** da home (`components/home/AnticipationRibbon.tsx`) lê
 `noticias_home_cache.json` (volume) via `lerNoticiasHome()` (`lib/noticias-home.ts`).
-`noticias-semanal.yml` (segunda 12:00 UTC) dispara `/api/cron/refresh-noticias`: o
-Railway lê as manchetes dos últimos 14 dias nos **RSS públicos das fontes** (Portos e
+`noticias-semanal.yml` (segunda 12:00 UTC) dispara `/api/cron/refresh-noticias`: a
+VPS lê as manchetes dos últimos 14 dias nos **RSS públicos das fontes** (Portos e
 Navios, Agência Brasil, Canal Rural, Brasil Mineral — lista `FEEDS` na rota) e a
 **DeepSeek** escolhe 3 do setor (porto/navegação/hidrologia/agro/minério), devolvendo
 índice + frase. (Até set/2026 era Claude Opus + web search; o Google News RSS foi
@@ -307,7 +307,7 @@ descartado porque os termos restringem a uso pessoal/não comercial.)
 `GET /api/health` expõe `checks.noticias` (frescor ≤ 9 dias). Ausência do cache **não**
 derruba o `ok` (janela antes do 1º run / uso do seed); só marca `ok:false` quando o
 cache EXISTE mas está velho — o caso "deck congelado com notícia velha". Protegido por
-`CRON_SECRET`. Precisa de `DEEPSEEK_API_KEY` no Railway.
+`CRON_SECRET`. Precisa de `DEEPSEEK_API_KEY` na VPS.
 
 ---
 
@@ -495,13 +495,13 @@ Cadeia (cada etapa também roda sozinha):
 | **qua 12:30** | `supervisor-boletim-semanal.yml` | Lê as 2 últimas semanas da série, manda no corpo para `POST /api/cron/supervisor-boletim` (diff determinístico + veredito; **só chama a IA se algum threshold disparar** → custo ~zero). Se `guinada`/`diverges`, abre/atualiza uma **Issue** (label `supervisor-boletim`) PROPONDO a revisão. A rota **nunca** altera o modelo — o Bruno aprova. |
 
 **Supervisor** (`app/api/cron/supervisor-boletim/route.ts`): mesma proteção do insights
-(`Bearer CRON_SECRET`), reusa `DEEPSEEK_API_KEY` do Railway. Thresholds de guinada
+(`Bearer CRON_SECRET`), reusa `DEEPSEEK_API_KEY` da VPS. Thresholds de guinada
 (rascunho): |Δcalado central| ≥ 0,75 m · |Δdata de restrição| ≥ 10 dias · ≥ 2 trocas
 de ano-análogo (top-3) · |Δprob| ≥ 0,25 · troca de fase ENSO. Cache de auditoria:
 `data/supervisor-boletim-cache.json`.
 
 **Secrets/vars (GitHub):** `RESEND_API_KEY` (secret), `RESEND_FROM`+`BOLETIM_RECIPIENTS`
-(vars), `CRON_SECRET` (já existe). Railway: `DEEPSEEK_API_KEY`+`CRON_SECRET`.
+(vars), `CRON_SECRET` (já existe). VPS: `DEEPSEEK_API_KEY`+`CRON_SECRET`.
 
 > Madeira: se Borba/Manicoré estiverem offline na telemetria, o z usa Humaitá+PV.
 > `DASH_API` aponta a API; `BOLETIM_OUT` redireciona o PDF.
