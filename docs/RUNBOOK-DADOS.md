@@ -181,6 +181,11 @@ node scripts/merge-portos-previa.mjs data/manual/portos_previa_2026.json
   repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela. Conferido: jan–nov/2025 = 22,13 Mt no site × 22,02 Mt na ANTAQ.
 - **Itapoá:** o terminal informa contêineres (24/12), não toneladas, e sem restows e shiftings. Toneladas estimadas com 1,65 TEU por unidade,
   13,4 t por TEU cheio e 2,05 t por TEU vazio, a mesma conversão de mar/abr.
+- **Itajaí (linha acrescentada à mão):** está fora do top N do gerador. A linha vem de `data/manual/porto_itajai_antaq.json` e entra com
+  `node scripts/merge-porto-linha.mjs data/manual/porto_itajai_antaq.json`; **rodar de novo depois de `gera-portos-series.mjs`**, que regrava
+  `portos[]`, e antes de `merge-portos-previa.mjs`. Histórico de 2021 a fev/2026: total anual oficial da ANTAQ por natureza, com a distribuição
+  mensal de outra extração da ANTAQ (contêiner ajustado ao total anual; o mesmo método na Portonave erra até 4,1% num mês). Sem série em TEU.
+  Mai–nov/2026: relatório mensal do site do porto (área arrendada + cais público); carga geral = total menos cheios menos vazios (1,83 t/TEU). O site fica acima da ANTAQ: jan–nov/2025 = 4,28 × 3,91 Mt (+9%).
 - O site pode somar terminais que a ANTAQ conta à parte — o aviso vai no bloco.
 - **Santos:** o Mensário FL.24 é o complexo todo; o FL.22 traz os TUPs (Cutrale, Dow, Usiminas,
   TIPLAM, DP World) por natureza. Santos = FL.24 − FL.22; DP World e TIPLAM entram nas linhas

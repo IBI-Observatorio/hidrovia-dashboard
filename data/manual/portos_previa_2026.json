@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T18:48:12",
+ "gerado_em": "2026-12-24T19:04:49",
  "metodo": "Valor de 2026 publicado pela autoridade portuária (site/boletim). Onde o site junta naturezas, repartido pela participação na ANTAQ do mesmo mês de 2025.",
  "aviso": "Mai–nov/2026: número publicado pela autoridade portuária, não pela ANTAQ (estatístico fora do ar). Pode incluir terminais que a ANTAQ conta à parte.",
  "pontos": [
@@ -1930,6 +1930,118 @@
    "mt": 0.8682,
    "est": true,
    "fonte": "Portonave (informado pelo terminal, 18/12/2026), contêiner"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.4166,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0245,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.4735,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0147,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.4848,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.0088,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.4066,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0008,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.3515,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.5155,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.001,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.3989,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
+  },
+  {
+   "porto": "Itajaí",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.0004,
+   "est": true,
+   "fonte": "Porto de Itajaí — relatório estatístico (site), área arrendada + cais público; carga geral estimada: total menos contêineres cheios e tara dos vazios (1,83 t por TEU)"
   },
   {
    "porto": "Porto Itapoá Terminais Portuários",
