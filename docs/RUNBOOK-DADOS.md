@@ -184,6 +184,8 @@ node scripts/merge-portos-previa.mjs data/manual/portos_previa_2026.json
 - **Rio de Janeiro e Itaguaí, mai–nov/2026:** tabela mensal por natureza da PortosRio (29/12/2026); substitui, no Rio, a divisão estimada do painel Power BI.
   Em jan–fev/2026 essa tabela fica acima da ANTAQ: Itaguaí +6%, Rio +11%.
 - **Santarém, mai–nov/2026:** relatório mensal da CDP (29/12/2026), por natureza; o GLP listado em granel sólido foi passado para granel líquido.
+- **Porto Chibatão, mai–nov/2026 (estimado):** o terminal informou só o total jan–nov/2026 (557.634 TEU). Desconta-se jan–abr (196.929 TEU cheios,
+  mais vazios na proporção de 2025); toneladas pelo peso por TEU de 2025 e divisão mensal pelo ritmo da ANTAQ 2025. Só contêiner. Trocar quando vier o número por mês.
 - **Rio Grande, jul–nov/2026:** só o contêiner, com o peso informado pelo Tecon Rio Grande (29/12/2026); granéis e carga geral desses meses faltam.
 - **Itajaí (linha acrescentada à mão):** está fora do top N do gerador. A linha vem de `data/manual/porto_itajai_antaq.json` e entra com
   `node scripts/merge-porto-linha.mjs data/manual/porto_itajai_antaq.json`; **rodar de novo depois de `gera-portos-series.mjs`**, que regrava

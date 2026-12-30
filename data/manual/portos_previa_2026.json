@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T21:40:46",
+ "gerado_em": "2026-12-30T09:33:00",
  "metodo": "Valor de 2026 publicado pela autoridade portuária (site/boletim). Onde o site junta naturezas, repartido pela participação na ANTAQ do mesmo mês de 2025.",
  "aviso": "Mai–nov/2026: número publicado pela autoridade portuária, não pela ANTAQ (estatístico fora do ar). Pode incluir terminais que a ANTAQ conta à parte.",
  "pontos": [
@@ -2602,6 +2602,62 @@
    "mt": 0.0141,
    "est": true,
    "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Porto Chibatão",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.5693,
+   "est": true,
+   "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
+  },
+  {
+   "porto": "Porto Chibatão",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.4404,
+   "est": true,
+   "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
+  },
+  {
+   "porto": "Porto Chibatão",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.5053,
+   "est": true,
+   "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
+  },
+  {
+   "porto": "Porto Chibatão",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.5438,
+   "est": true,
+   "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
+  },
+  {
+   "porto": "Porto Chibatão",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.4245,
+   "est": true,
+   "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
+  },
+  {
+   "porto": "Porto Chibatão",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.4811,
+   "est": true,
+   "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
+  },
+  {
+   "porto": "Porto Chibatão",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.4597,
+   "est": true,
+   "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
   },
   {
    "porto": "Santarém",
