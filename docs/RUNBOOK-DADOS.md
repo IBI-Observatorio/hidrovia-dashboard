@@ -181,6 +181,10 @@ node scripts/merge-portos-previa.mjs data/manual/portos_previa_2026.json
   repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela. Conferido: jan–nov/2025 = 22,13 Mt no site × 22,02 Mt na ANTAQ.
 - **Itapoá:** o terminal informa contêineres (24/12), não toneladas, e sem restows e shiftings. Toneladas estimadas com 1,65 TEU por unidade,
   13,4 t por TEU cheio e 2,05 t por TEU vazio, a mesma conversão de mar/abr.
+- **Rio de Janeiro e Itaguaí, mai–nov/2026:** tabela mensal por natureza da PortosRio (29/12/2026); substitui, no Rio, a divisão estimada do painel Power BI.
+  Em jan–fev/2026 essa tabela fica acima da ANTAQ: Itaguaí +6%, Rio +11%.
+- **Santarém, mai–nov/2026:** relatório mensal da CDP (29/12/2026), por natureza; o GLP listado em granel sólido foi passado para granel líquido.
+- **Rio Grande, jul–nov/2026:** só o contêiner, com o peso informado pelo Tecon Rio Grande (29/12/2026); granéis e carga geral desses meses faltam.
 - **Itajaí (linha acrescentada à mão):** está fora do top N do gerador. A linha vem de `data/manual/porto_itajai_antaq.json` e entra com
   `node scripts/merge-porto-linha.mjs data/manual/porto_itajai_antaq.json`; **rodar de novo depois de `gera-portos-series.mjs`**, que regrava
   `portos[]`, e antes de `merge-portos-previa.mjs`. Histórico de 2021 a fev/2026: total anual oficial da ANTAQ por natureza, com a distribuição

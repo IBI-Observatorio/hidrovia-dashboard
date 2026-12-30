@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T19:04:49",
+ "gerado_em": "2026-12-29T21:40:46",
  "metodo": "Valor de 2026 publicado pela autoridade portuária (site/boletim). Onde o site junta naturezas, repartido pela participação na ANTAQ do mesmo mês de 2025.",
  "aviso": "Mai–nov/2026: número publicado pela autoridade portuária, não pela ANTAQ (estatístico fora do ar). Pode incluir terminais que a ANTAQ conta à parte.",
  "pontos": [
@@ -2215,225 +2215,561 @@
    "porto": "Rio de Janeiro",
    "natureza": "conteinerizada",
    "data": "2026-05",
-   "mt": 0.9851,
+   "mt": 1.0793,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_solido",
    "data": "2026-05",
-   "mt": 0.1845,
+   "mt": 0.1835,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "carga_geral",
    "data": "2026-05",
-   "mt": 0.0881,
+   "mt": 0.0669,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_liquido",
    "data": "2026-05",
-   "mt": 0.0222,
+   "mt": 0.0331,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "conteinerizada",
    "data": "2026-06",
-   "mt": 1.1467,
+   "mt": 1.2609,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_solido",
    "data": "2026-06",
-   "mt": 0.2148,
+   "mt": 0.2132,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "carga_geral",
    "data": "2026-06",
-   "mt": 0.1026,
+   "mt": 0.0846,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_liquido",
    "data": "2026-06",
-   "mt": 0.0259,
+   "mt": 0.0313,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "conteinerizada",
    "data": "2026-07",
-   "mt": 1.1929,
+   "mt": 1.2902,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_solido",
    "data": "2026-07",
-   "mt": 0.2234,
+   "mt": 0.2417,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "carga_geral",
    "data": "2026-07",
-   "mt": 0.1067,
+   "mt": 0.0799,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_liquido",
    "data": "2026-07",
-   "mt": 0.0269,
+   "mt": 0.0372,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "conteinerizada",
    "data": "2026-08",
-   "mt": 1.1775,
+   "mt": 1.4087,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_solido",
    "data": "2026-08",
-   "mt": 0.2205,
+   "mt": 0.1258,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "carga_geral",
    "data": "2026-08",
-   "mt": 0.1053,
+   "mt": 0.0836,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_liquido",
    "data": "2026-08",
-   "mt": 0.0266,
+   "mt": 0.0175,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "conteinerizada",
    "data": "2026-09",
-   "mt": 1.2699,
+   "mt": 1.4974,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_solido",
    "data": "2026-09",
-   "mt": 0.2378,
+   "mt": 0.1659,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "carga_geral",
    "data": "2026-09",
-   "mt": 0.1136,
+   "mt": 0.0993,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_liquido",
    "data": "2026-09",
-   "mt": 0.0287,
+   "mt": 0.0145,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "conteinerizada",
    "data": "2026-10",
-   "mt": 1.293,
+   "mt": 1.528,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_solido",
    "data": "2026-10",
-   "mt": 0.2422,
+   "mt": 0.1999,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "carga_geral",
    "data": "2026-10",
-   "mt": 0.1157,
+   "mt": 0.1189,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_liquido",
    "data": "2026-10",
-   "mt": 0.0292,
+   "mt": 0.0176,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "conteinerizada",
    "data": "2026-11",
-   "mt": 1.1467,
+   "mt": 1.457,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_solido",
    "data": "2026-11",
-   "mt": 0.2148,
+   "mt": 0.2099,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "carga_geral",
    "data": "2026-11",
-   "mt": 0.1026,
+   "mt": 0.0763,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Rio de Janeiro",
    "natureza": "granel_liquido",
    "data": "2026-11",
-   "mt": 0.0259,
+   "mt": 0.0098,
    "est": true,
-   "fonte": "PortosRio — Dashboard Executivo (Power BI), total mensal; natureza pela composição jan–nov/2026 do painel"
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 4.3783,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "conteinerizada",
+   "data": "2026-05",
+   "mt": 0.1526,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0133,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 5.2444,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "conteinerizada",
+   "data": "2026-06",
+   "mt": 0.092,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.03,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 5.7518,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.1118,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.0033,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 4.8921,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.1422,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0451,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 5.2482,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.0642,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.0321,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 5.123,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.1166,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.0715,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 3.5323,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.0918,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Itaguaí",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.0141,
+   "est": true,
+   "fonte": "PortosRio — movimentação mensal por natureza (informada pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 1.8116,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_liquido",
+   "data": "2026-05",
+   "mt": 0.0478,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "carga_geral",
+   "data": "2026-05",
+   "mt": 0.0004,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 1.608,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_liquido",
+   "data": "2026-06",
+   "mt": 0.0739,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "carga_geral",
+   "data": "2026-06",
+   "mt": 0.0004,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 1.8249,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_liquido",
+   "data": "2026-07",
+   "mt": 0.0746,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "carga_geral",
+   "data": "2026-07",
+   "mt": 0.0001,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 1.661,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_liquido",
+   "data": "2026-08",
+   "mt": 0.0703,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "carga_geral",
+   "data": "2026-08",
+   "mt": 0.0003,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 1.3778,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_liquido",
+   "data": "2026-09",
+   "mt": 0.0725,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "carga_geral",
+   "data": "2026-09",
+   "mt": 0.0,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 1.2928,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_liquido",
+   "data": "2026-10",
+   "mt": 0.059,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "carga_geral",
+   "data": "2026-10",
+   "mt": 0.0012,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 1.6337,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "granel_liquido",
+   "data": "2026-11",
+   "mt": 0.035,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
+  },
+  {
+   "porto": "Santarém",
+   "natureza": "carga_geral",
+   "data": "2026-11",
+   "mt": 0.0025,
+   "est": true,
+   "fonte": "CDP — relatório mensal de movimentação de mercadoria (informado pela autoridade portuária, 29/12/2026)"
   },
   {
    "porto": "Terminal Aquaviário de Madre de Deus",
@@ -2778,6 +3114,46 @@
    "mt": 0.7753,
    "est": true,
    "fonte": "Portos RS — acumulados por local de atracação (PDFs 729/730/733), sem os TUPs (Bianchini, Yara, Bunge, Braskem); total repartido pela ANTAQ 2025"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "conteinerizada",
+   "data": "2026-07",
+   "mt": 0.7383,
+   "est": true,
+   "fonte": "Tecon Rio Grande (informado pelo terminal, 29/12/2026): peso dos contêineres; as demais cargas do porto não estão incluídas"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "conteinerizada",
+   "data": "2026-08",
+   "mt": 0.7429,
+   "est": true,
+   "fonte": "Tecon Rio Grande (informado pelo terminal, 29/12/2026): peso dos contêineres; as demais cargas do porto não estão incluídas"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "conteinerizada",
+   "data": "2026-09",
+   "mt": 0.8893,
+   "est": true,
+   "fonte": "Tecon Rio Grande (informado pelo terminal, 29/12/2026): peso dos contêineres; as demais cargas do porto não estão incluídas"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "conteinerizada",
+   "data": "2026-10",
+   "mt": 0.9413,
+   "est": true,
+   "fonte": "Tecon Rio Grande (informado pelo terminal, 29/12/2026): peso dos contêineres; as demais cargas do porto não estão incluídas"
+  },
+  {
+   "porto": "Rio Grande",
+   "natureza": "conteinerizada",
+   "data": "2026-11",
+   "mt": 0.8777,
+   "est": true,
+   "fonte": "Tecon Rio Grande (informado pelo terminal, 29/12/2026): peso dos contêineres; as demais cargas do porto não estão incluídas"
   },
   {
    "porto": "Terbian - Terminal Bianchini",
