@@ -186,6 +186,10 @@ node scripts/merge-portos-previa.mjs data/manual/portos_previa_2026.json
 - **Santarém, mai–nov/2026:** relatório mensal da CDP (29/12/2026), por natureza; o GLP listado em granel sólido foi passado para granel líquido.
 - **Porto Chibatão, mai–nov/2026 (estimado):** o terminal informou só o total jan–nov/2026 (557.634 TEU). Desconta-se jan–abr (196.929 TEU cheios,
   mais vazios na proporção de 2025); toneladas pelo peso por TEU de 2025 e divisão mensal pelo ritmo da ANTAQ 2025. Só contêiner. Trocar quando vier o número por mês.
+- **Ponta da Madeira e Açu (minério), mai–nov/2026 (estimado):** exportação de minério de ferro (SH4 2601) por via aquaviária no Comex Stat, pelas
+  alfândegas de São Luís (0317903) e Campos dos Goytacazes (0710251). Peso líquido, só exportação, no mês do registro aduaneiro (pode cair no mês vizinho).
+  Em mai–nov/2025 deu 1,7% abaixo (Ponta da Madeira) e 9% acima (Açu) da ANTAQ. Vitória e Itaguaí não servem: cada alfândega junta mais de um terminal.
+  Trocar quando vier o número por mês dos terminais.
 - **Rio Grande, jul–nov/2026:** só o contêiner, com o peso informado pelo Tecon Rio Grande (29/12/2026); granéis e carga geral desses meses faltam.
 - **Itajaí (linha acrescentada à mão):** está fora do top N do gerador. A linha vem de `data/manual/porto_itajai_antaq.json` e entra com
   `node scripts/merge-porto-linha.mjs data/manual/porto_itajai_antaq.json`; **rodar de novo depois de `gera-portos-series.mjs`**, que regrava

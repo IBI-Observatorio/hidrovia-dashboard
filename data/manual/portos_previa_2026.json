@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-30T09:33:00",
+ "gerado_em": "2026-12-30T12:23:13",
  "metodo": "Valor de 2026 publicado pela autoridade portuária (site/boletim). Onde o site junta naturezas, repartido pela participação na ANTAQ do mesmo mês de 2025.",
- "aviso": "Mai–nov/2026: número publicado pela autoridade portuária, não pela ANTAQ (estatístico fora do ar). Pode incluir terminais que a ANTAQ conta à parte.",
+ "aviso": "Mai–nov/2026: número da autoridade portuária ou do terminal (minério de Ponta da Madeira e do Açu: exportação do Comex Stat/MDIC), não da ANTAQ, sem dados publicados desde fevereiro. Pode incluir terminais que a ANTAQ conta à parte.",
  "pontos": [
   {
    "porto": "Santos",
@@ -2658,6 +2658,118 @@
    "mt": 0.4597,
    "est": true,
    "fonte": "Porto Chibatão (total de TEU jan–nov/2026 informado pelo terminal, 24/12/2026): só contêiner; toneladas e divisão por mês estimadas (peso por TEU e ritmo mensal da ANTAQ 2025)"
+  },
+  {
+   "porto": "Terminal Marítimo de Ponta da Madeira",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 9.6983,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de São Luís, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Terminal Marítimo de Ponta da Madeira",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 17.2175,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de São Luís, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Terminal Marítimo de Ponta da Madeira",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 13.6075,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de São Luís, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Terminal Marítimo de Ponta da Madeira",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 15.2288,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de São Luís, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Terminal Marítimo de Ponta da Madeira",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 13.533,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de São Luís, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Terminal Marítimo de Ponta da Madeira",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 15.4542,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de São Luís, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Terminal Marítimo de Ponta da Madeira",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 15.3382,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de São Luís, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Porto do Açu - Terminal de Minério",
+   "natureza": "granel_solido",
+   "data": "2026-05",
+   "mt": 2.0788,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de Campos dos Goytacazes, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Porto do Açu - Terminal de Minério",
+   "natureza": "granel_solido",
+   "data": "2026-06",
+   "mt": 2.4531,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de Campos dos Goytacazes, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Porto do Açu - Terminal de Minério",
+   "natureza": "granel_solido",
+   "data": "2026-07",
+   "mt": 2.8832,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de Campos dos Goytacazes, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Porto do Açu - Terminal de Minério",
+   "natureza": "granel_solido",
+   "data": "2026-08",
+   "mt": 1.7524,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de Campos dos Goytacazes, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Porto do Açu - Terminal de Minério",
+   "natureza": "granel_solido",
+   "data": "2026-09",
+   "mt": 2.2649,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de Campos dos Goytacazes, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Porto do Açu - Terminal de Minério",
+   "natureza": "granel_solido",
+   "data": "2026-10",
+   "mt": 1.6051,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de Campos dos Goytacazes, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
+  },
+  {
+   "porto": "Porto do Açu - Terminal de Minério",
+   "natureza": "granel_solido",
+   "data": "2026-11",
+   "mt": 1.3815,
+   "est": true,
+   "fonte": "Comex Stat (MDIC/SECEX) — exportação de minério de ferro pela alfândega de Campos dos Goytacazes, peso líquido, consulta de 30/12/2026; estimativa: só exportação, no mês do registro aduaneiro"
   },
   {
    "porto": "Santarém",
