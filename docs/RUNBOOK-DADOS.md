@@ -146,6 +146,67 @@ Rodar `node scripts/atualiza-portos.mjs` **sem args** só re-deriva tudo do can�
 texto editorial `home.insight` (revise à mão). Os scripts abaixo são os passos avulsos
 (o pipeline já os chama):
 
+### Prévia por porto com o número do site (`scripts/merge-portos-previa.mjs`)
+
+Quando a ANTAQ está sem o mês (sem dados publicados depois de fev/2026) e só **alguns**
+portos publicam, a carga vai para o bloco **`previa_portos`** do canônico, sem
+mexer em `referencia`, `meses_preliminares`, nacional nem `portos[].naturezas`.
+
+**Regra (Bruno, 16/12/2026): 2025 é ANTAQ; mai–nov/2026 é o número publicado no site
+da autoridade portuária.** Sem variação a/a.
+
+```bash
+# 1) raspadores em C:\Dev\Claude\Hidrovias\scrapers:
+#    paranagua_appa.py, santos_mensario_pdf.py, codeba_bahia.py 2026, imbituba_scpar.py 2026
+#    Santos/Paranaguá: totais por grupo em scrapers/data/santos_paranagua_grupos_2026.json
+#    Pecém (relatório mensal PDF, p.9) e Rio Grande (PDFs 729/730/733) lidos à mão → fixos em gera_previa_nivel.py
+# 2) monta os pontos
+python ../scrapers/gera_previa_nivel.py public/data/antaq/dashboard/portos-series.json data/manual/portos_previa_2026.json
+# 3) grava o bloco (idempotente)
+node scripts/merge-portos-previa.mjs data/manual/portos_previa_2026.json
+```
+
+- Onde o site junta naturezas (Santos/Paranaguá: carga geral com contêiner; Rio Grande
+  e Imbituba: só total), o valor é repartido pela participação de cada natureza na
+  ANTAQ do mesmo mês de 2025. Codeba (maio) e Pecém trazem a natureza.
+- Informados pelas autoridades portuárias e terminais, fixos em `gera_previa_nivel.py`: Porto Sudeste (terminal; o líquido
+  veio "mil vezes maior" na tabela, dividido por 1.000), Vitória (Vports, por natureza), Itaqui (EMAP, por natureza, 17/12; o GS de Itaqui na série era cópia do GL desde a rodada de 16/09/2026; restaurado em 23/12/2026 da versão de 16/08, commit d856585),
+  Vila do Conde (CDP, por natureza, 18/12; bauxita e fertilizantes que a CDP lança como carga geral foram passados para granel sólido; contêiner de nov/2026 = 437 mil t, ~3× o normal, carregado como veio),
+  Portonave (terminal, contêiner, informado em 18/12),
+  Rio Grande (Portos RS, mai–jun: diferença dos acumulados por local de atracação, PDFs 729/730/733; sem os TUPs Bianchini, Yara, Bunge e Braskem — o Bianchini entra no Terbian; Yara/Bunge/Braskem ficam fora),
+  Salvador e Aratu jun–nov (Codeba, 23/12: só o total por porto, repartido pela ANTAQ 2025; jan–mai bate com o site; se o site publicar o mês, ele tem prioridade),
+  São Francisco do Sul (APSFS, maio pelo site e jun–nov informado pelo porto; siderúrgicos + carga geral → carga geral, granel → GS).
+- **Suape:** tabela mensal do site por berço e mercadoria (`/pt/operacoes/movimentacao-de-cargas?filter[mes]=MM&filter[ano]=2026`), somada por
+  natureza em `scrapers/data/suape_jan_nov2026_site.json`. O XLS do site tem erro de escala: ler a página. Nov/2026 = total informado pelo porto (2.860.987 t),
+  repartido pela proporção do acumulado jan–nov divulgado menos jan–out da tabela. Conferido: jan–nov/2025 = 22,13 Mt no site × 22,02 Mt na ANTAQ.
+- **Itapoá:** o terminal informa contêineres (24/12), não toneladas, e sem restows e shiftings. Toneladas estimadas com 1,65 TEU por unidade,
+  13,4 t por TEU cheio e 2,05 t por TEU vazio, a mesma conversão de mar/abr.
+- **Rio de Janeiro e Itaguaí, mai–nov/2026:** tabela mensal por natureza da PortosRio (29/12/2026); substitui, no Rio, a divisão estimada do painel Power BI.
+  Em jan–fev/2026 essa tabela fica acima da ANTAQ: Itaguaí +6%, Rio +11%.
+- **Santarém, mai–nov/2026:** relatório mensal da CDP (29/12/2026), por natureza; o GLP listado em granel sólido foi passado para granel líquido.
+- **Porto Chibatão, mai–nov/2026 (estimado):** o terminal informou só o total jan–nov/2026 (557.634 TEU). Desconta-se jan–abr (196.929 TEU cheios,
+  mais vazios na proporção de 2025); toneladas pelo peso por TEU de 2025 e divisão mensal pelo ritmo da ANTAQ 2025. Só contêiner. Trocar quando vier o número por mês.
+- **Ponta da Madeira e Açu (minério), mai–nov/2026 (estimado):** exportação de minério de ferro (SH4 2601) por via aquaviária no Comex Stat, pelas
+  alfândegas de São Luís (0317903) e Campos dos Goytacazes (0710251). Peso líquido, só exportação, no mês do registro aduaneiro (pode cair no mês vizinho).
+  Em mai–nov/2025 deu 1,7% abaixo (Ponta da Madeira) e 9% acima (Açu) da ANTAQ. Vitória e Itaguaí não servem: cada alfândega junta mais de um terminal.
+  Trocar quando vier o número por mês dos terminais.
+- **Rio Grande, jul–nov/2026:** só o contêiner, com o peso informado pelo Tecon Rio Grande (29/12/2026); granéis e carga geral desses meses faltam.
+- **Itajaí (linha acrescentada à mão):** está fora do top N do gerador. A linha vem de `data/manual/porto_itajai_antaq.json` e entra com
+  `node scripts/merge-porto-linha.mjs data/manual/porto_itajai_antaq.json`; **rodar de novo depois de `gera-portos-series.mjs`**, que regrava
+  `portos[]`, e antes de `merge-portos-previa.mjs`. Histórico de 2021 a fev/2026: total anual oficial da ANTAQ por natureza, com a distribuição
+  mensal de outra extração da ANTAQ (contêiner ajustado ao total anual; o mesmo método na Portonave erra até 4,1% num mês). Sem série em TEU.
+  Mai–nov/2026: relatório mensal do site do porto (área arrendada + cais público); carga geral = total menos cheios menos vazios (1,83 t/TEU). O site fica acima da ANTAQ: jan–nov/2025 = 4,28 × 3,91 Mt (+9%).
+- O site pode somar terminais que a ANTAQ conta à parte — o aviso vai no bloco.
+- **Santos:** o Mensário FL.24 é o complexo todo; o FL.22 traz os TUPs (Cutrale, Dow, Usiminas,
+  TIPLAM, DP World) por natureza. Santos = FL.24 − FL.22; DP World e TIPLAM entram nas linhas
+  próprias (`scrapers/data/santos_tups_fl22_2026.json`). Conferido: mai/26 = 12,93 Mt × ANTAQ mai/25 = 12,96 Mt.
+- A página `/portos/movimentacao` tira os meses do nacional e **ainda não lê** `previa_portos`.
+- ⚠️ A API já devolveu séries trocadas entre portos/naturezas em várias rodadas do `gera-portos-series.mjs`.
+  Depois de rodar, conferir em cada porto se a soma das 4 naturezas nos últimos 12 meses bate com `vol12m_mt`.
+  Em 23/12/2026 foram restaurados da versão de 16/08 (d856585): Itaqui (granel sólido) e o contêiner de TKCSA, Gregório Curvo e Hidrovias do Brasil Miritituba.
+- O `gera-portos-series.mjs` reescreve o JSON e **apaga** o bloco — quando a ANTAQ
+  publicar os meses, é o comportamento desejado.
+
 ### Passo avulso — merge de um mês (`scripts/merge-portos-manual.mjs`)
 
 ```bash
